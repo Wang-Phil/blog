@@ -1,0 +1,26 @@
+{
+  "/tech/": [
+    {
+      "text": "测试开发",
+      "items": [
+        {
+          "text": "测试开发入门笔记",
+          "link": "/tech/test-development-notes.md"
+        }
+      ]
+    }
+  ],
+  "/blog/": [
+    {
+      "text": "碎碎念",
+      "items": [
+        {
+          "text": "博客开张",
+          "link": "/blog/hello-world.md"
+        }
+      ]
+    }
+  ],
+  "/read/": [],
+  "/life/": []
+}
