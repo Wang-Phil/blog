@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+    <channel>
+        <title>Phil's Blog</title>
+        <link>https://wang-phil.github.io</link>
+        <description>undefined</description>
+        <lastBuildDate>Sun, 28 Jun 2026 09:13:52 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <copyright>Copyright (c) 2023-present, Phil</copyright>
+        <item>
+            <title><![CDATA[博客开张]]></title>
+            <link>https://wang-phil.github.io/blog/blog/hello-world.html</link>
+            <guid>https://wang-phil.github.io/blog/blog/hello-world.html</guid>
+            <pubDate>Sun, 28 Jun 2026 09:10:21 GMT</pubDate>
+            <description><![CDATA[博客开张
+新博客基于 VitePress 搭建，参考了 华铧's Blog 的结构。
+ 为什么重建
+- 统一用 GitHub Pages 托管，地址：`https://wang-phil.github]]></description>
+            <content:encoded><![CDATA[<h1 id="博客开张" tabindex="-1">博客开张 <a class="header-anchor" href="#博客开张" aria-label="Permalink to &quot;博客开张&quot;"></a></h1>
+<p>新博客基于 <a href="https://vitepress.dev/" target="_blank" rel="noreferrer">VitePress</a> 搭建，参考了 <a href="https://hua-bang.github.io/blog/" target="_blank" rel="noreferrer">华铧's Blog</a> 的结构。</p>
+<h2 id="为什么重建" tabindex="-1">为什么重建 <a class="header-anchor" href="#为什么重建" aria-label="Permalink to &quot;为什么重建&quot;"></a></h2>
+<ul>
+<li>统一用 GitHub Pages 托管，地址：<code>https://wang-phil.github.io/blog/</code></li>
+<li>分类清晰：Tech / Blog / Read / Life</li>
+<li>支持 RSS、本地搜索与深色模式</li>
+</ul>
+<h2 id="接下来" tabindex="-1">接下来 <a class="header-anchor" href="#接下来" aria-label="Permalink to &quot;接下来&quot;"></a></h2>
+<p>Graduated from Jilin University, joined Tencent as a Test Development Engineer — 会在这里持续更新。</p>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[Blog]]></title>
+            <link>https://wang-phil.github.io/blog/blog/</link>
+            <guid>https://wang-phil.github.io/blog/blog/</guid>
+            <pubDate>Sun, 28 Jun 2026 09:10:21 GMT</pubDate>
+            <description><![CDATA[日常 Blog 与随笔。]]></description>
+            <content:encoded><![CDATA[<h1 id="blog" tabindex="-1">Blog <a class="header-anchor" href="#blog" aria-label="Permalink to &quot;Blog&quot;"></a></h1>
+<p>日常 Blog 与随笔。</p>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[Life]]></title>
+            <link>https://wang-phil.github.io/blog/life/</link>
+            <guid>https://wang-phil.github.io/blog/life/</guid>
+            <pubDate>Sun, 28 Jun 2026 09:10:21 GMT</pubDate>
+            <description><![CDATA[生活记录与随笔。]]></description>
+            <content:encoded><![CDATA[<h1 id="life" tabindex="-1">Life <a class="header-anchor" href="#life" aria-label="Permalink to &quot;Life&quot;"></a></h1>
+<p>生活记录与随笔。</p>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[About Me]]></title>
+            <link>https://wang-phil.github.io/blog/me/</link>
+            <guid>https://wang-phil.github.io/blog/me/</guid>
+            <pubDate>Sun, 28 Jun 2026 09:10:21 GMT</pubDate>
+            <description><![CDATA[Self introduction
+- 腾讯测试开发工程师，关注自动化测试、质量工程与测试基础设施。
+- 吉林大学计算机科学与技术学院硕士，东莞理工学院软件工程本科。
+- 个人博客用于记录技术探索、阅]]></description>
+            <content:encoded><![CDATA[<h1 id="about-me" tabindex="-1">About Me <a class="header-anchor" href="#about-me" aria-label="Permalink to &quot;About Me&quot;"></a></h1>
+<h2 id="self-introduction" tabindex="-1">Self introduction <a class="header-anchor" href="#self-introduction" aria-label="Permalink to &quot;Self introduction&quot;"></a></h2>
+<ul>
+<li>
+<p>腾讯测试开发工程师，关注自动化测试、质量工程与测试基础设施。</p>
+</li>
+<li>
+<p>吉林大学计算机科学与技术学院硕士，东莞理工学院软件工程本科。</p>
+</li>
+<li>
+<p>个人博客用于记录技术探索、阅读笔记与生活点滴。</p>
+</li>
+<li>
+<p>终身学习者，对编程、人工智能、计算机图形学、哲学与信息科学保持兴趣。</p>
+</li>
+</ul>
+<h2 id="follow-me" tabindex="-1">Follow Me <a class="header-anchor" href="#follow-me" aria-label="Permalink to &quot;Follow Me&quot;"></a></h2>
+<ul>
+<li><a href="https://github.com/Wang-Phil" target="_blank" rel="noreferrer">GitHub</a></li>
+<li><a href="https://blog.csdn.net/m0_46335449" target="_blank" rel="noreferrer">CSDN 博客</a></li>
+<li><a href="https://twitter.com/Phil_Wang66" target="_blank" rel="noreferrer">Twitter</a></li>
+<li><a href="https://www.zhihu.com/people/wu-jin-zhi-zhan-20" target="_blank" rel="noreferrer">知乎</a></li>
+<li><a href="https://space.bilibili.com/476624719/" target="_blank" rel="noreferrer">Bilibili</a></li>
+</ul>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[Read]]></title>
+            <link>https://wang-phil.github.io/blog/read/</link>
+            <guid>https://wang-phil.github.io/blog/read/</guid>
+            <pubDate>Sun, 28 Jun 2026 09:10:21 GMT</pubDate>
+            <description><![CDATA[读书笔记与阅读摘录。]]></description>
+            <content:encoded><![CDATA[<h1 id="read" tabindex="-1">Read <a class="header-anchor" href="#read" aria-label="Permalink to &quot;Read&quot;"></a></h1>
+<p>读书笔记与阅读摘录。</p>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[Tech]]></title>
+            <link>https://wang-phil.github.io/blog/tech/</link>
+            <guid>https://wang-phil.github.io/blog/tech/</guid>
+            <pubDate>Sun, 28 Jun 2026 09:10:21 GMT</pubDate>
+            <description><![CDATA[技术文章与工程实践。
+ 分类
+- 测试开发与自动化
+- Java / Spring 生态
+- 工程化与工具链
+欢迎从侧边栏浏览具体文章。]]></description>
+            <content:encoded><![CDATA[<h1 id="tech" tabindex="-1">Tech <a class="header-anchor" href="#tech" aria-label="Permalink to &quot;Tech&quot;"></a></h1>
+<p>技术文章与工程实践。</p>
+<h2 id="分类" tabindex="-1">分类 <a class="header-anchor" href="#分类" aria-label="Permalink to &quot;分类&quot;"></a></h2>
+<ul>
+<li>测试开发与自动化</li>
+<li>Java / Spring 生态</li>
+<li>工程化与工具链</li>
+</ul>
+<p>欢迎从侧边栏浏览具体文章。</p>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[测试开发入门笔记]]></title>
+            <link>https://wang-phil.github.io/blog/tech/test-development-notes.html</link>
+            <guid>https://wang-phil.github.io/blog/tech/test-development-notes.html</guid>
+            <pubDate>Sun, 28 Jun 2026 09:10:21 GMT</pubDate>
+            <description><![CDATA[测试开发入门笔记
+测试开发（Test Development / SDET）介于开发与测试之间：既要理解业务与质量目标，也要用代码构建可维护的测试体系。
+ 常见方向
+- 接口自动化：覆盖 API 回归]]></description>
+            <content:encoded><![CDATA[<h1 id="测试开发入门笔记" tabindex="-1">测试开发入门笔记 <a class="header-anchor" href="#测试开发入门笔记" aria-label="Permalink to &quot;测试开发入门笔记&quot;"></a></h1>
+<p>测试开发（Test Development / SDET）介于开发与测试之间：既要理解业务与质量目标，也要用代码构建可维护的测试体系。</p>
+<h2 id="常见方向" tabindex="-1">常见方向 <a class="header-anchor" href="#常见方向" aria-label="Permalink to &quot;常见方向&quot;"></a></h2>
+<ul>
+<li><strong>接口自动化</strong>：覆盖 API 回归，接入 CI/CD</li>
+<li><strong>UI / E2E 自动化</strong>：关键链路端到端验证</li>
+<li><strong>测试平台</strong>：用例管理、数据构造、报告与度量</li>
+<li><strong>质量工程</strong>：稳定性、性能、发布门禁</li>
+</ul>
+<h2 id="下一步" tabindex="-1">下一步 <a class="header-anchor" href="#下一步" aria-label="Permalink to &quot;下一步&quot;"></a></h2>
+<p>后续会在这里记录腾讯工作中的实践与思考。</p>
+]]></content:encoded>
+        </item>
+    </channel>
+</rss>
