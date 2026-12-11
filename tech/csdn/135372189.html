@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>面向对象编程（高级） | Phil's Blog</title>
+    <meta name="description" content="Inspire Creativity, Enrich Life.">
+    <meta name="generator" content="VitePress v1.6.4">
+    <link rel="preload stylesheet" href="/blog/assets/style.C-lwvCuy.css" as="style">
+    <link rel="preload stylesheet" href="/blog/vp-icons.css" as="style">
+    
+    <script type="module" src="/blog/assets/app._9fSSjcA.js"></script>
+    <link rel="preload" href="/blog/assets/inter-roman-latin.Di8DUHzh.woff2" as="font" type="font/woff2" crossorigin="">
+    <link rel="modulepreload" href="/blog/assets/chunks/theme.BtBKmcx8.js">
+    <link rel="modulepreload" href="/blog/assets/chunks/framework.DZ4hGonn.js">
+    <link rel="modulepreload" href="/blog/assets/tech_csdn_135372189.md.Bo9ex1Ug.lean.js">
+    <script id="check-dark-mode">(()=>{const e=localStorage.getItem("vitepress-theme-appearance")||"auto",a=window.matchMedia("(prefers-color-scheme: dark)").matches;(!e||e==="auto"?a:e==="dark")&&document.documentElement.classList.add("dark")})();</script>
+    <script id="check-mac-os">document.documentElement.classList.toggle("mac",/Mac|iPhone|iPod|iPad/i.test(navigator.platform));</script>
+  </head>
+  <body>
+    <div id="app"><div class="Layout" data-v-5d98c3a5><!--[--><!--]--><!--[--><span tabindex="-1" data-v-0b0ada53></span><a href="#VPContent" class="VPSkipLink visually-hidden" data-v-0b0ada53>Skip to content</a><!--]--><!----><header class="VPNav" data-v-5d98c3a5 data-v-ae24b3ad><div class="VPNavBar" data-v-ae24b3ad data-v-6aa21345><div class="wrapper" data-v-6aa21345><div class="container" data-v-6aa21345><div class="title" data-v-6aa21345><div class="VPNavBarTitle has-sidebar" data-v-6aa21345 data-v-1168a8e4><a class="title" href="/blog/" data-v-1168a8e4><!--[--><!--]--><!--[--><img class="VPImage logo" src="https://github.com/Wang-Phil.png" style="border-radius:50%;" alt data-v-8426fc1a><!--]--><span data-v-1168a8e4>Phil&#39;s Blog</span><!--[--><!--]--></a></div></div><div class="content" data-v-6aa21345><div class="content-body" data-v-6aa21345><!--[--><!--]--><div class="VPNavBarSearch search" data-v-6aa21345><!--[--><!----><div id="local-search"><button type="button" class="DocSearch DocSearch-Button" aria-label="Search"><span class="DocSearch-Button-Container"><span class="vp-icon DocSearch-Search-Icon"></span><span class="DocSearch-Button-Placeholder">Search</span></span><span class="DocSearch-Button-Keys"><kbd class="DocSearch-Button-Key"></kbd><kbd class="DocSearch-Button-Key">K</kbd></span></button></div><!--]--></div><nav aria-labelledby="main-nav-aria-label" class="VPNavBarMenu menu" data-v-6aa21345 data-v-dc692963><span id="main-nav-aria-label" class="visually-hidden" data-v-dc692963> Main Navigation </span><!--[--><!--[--><a class="VPLink link VPNavBarMenuLink" href="/blog/" tabindex="0" data-v-dc692963 data-v-e56f3d57><!--[--><span data-v-e56f3d57>Home</span><!--]--></a><!--]--><!--[--><a class="VPLink link VPNavBarMenuLink" href="/blog/tech/" tabindex="0" data-v-dc692963 data-v-e56f3d57><!--[--><span data-v-e56f3d57>🧑🏻‍💻 Tech</span><!--]--></a><!--]--><!--[--><a class="VPLink link VPNavBarMenuLink" href="/blog/blog/" tabindex="0" data-v-dc692963 data-v-e56f3d57><!--[--><span data-v-e56f3d57>✍🏼 Blog</span><!--]--></a><!--]--><!--[--><a class="VPLink link VPNavBarMenuLink" href="/blog/read/" tabindex="0" data-v-dc692963 data-v-e56f3d57><!--[--><span data-v-e56f3d57>📖 Read</span><!--]--></a><!--]--><!--[--><a class="VPLink link VPNavBarMenuLink" href="/blog/life/" tabindex="0" data-v-dc692963 data-v-e56f3d57><!--[--><span data-v-e56f3d57>👋🏻 Life</span><!--]--></a><!--]--><!--[--><a class="VPLink link VPNavBarMenuLink" href="/blog/me/" tabindex="0" data-v-dc692963 data-v-e56f3d57><!--[--><span data-v-e56f3d57>⭐️ Me</span><!--]--></a><!--]--><!--]--></nav><!----><div class="VPNavBarAppearance appearance" data-v-6aa21345 data-v-6c893767><button class="VPSwitch VPSwitchAppearance" type="button" role="switch" title aria-checked="false" data-v-6c893767 data-v-5337faa4 data-v-1d5665e3><span class="check" data-v-1d5665e3><span class="icon" data-v-1d5665e3><!--[--><span class="vpi-sun sun" data-v-5337faa4></span><span class="vpi-moon moon" data-v-5337faa4></span><!--]--></span></span></button></div><div class="VPSocialLinks VPNavBarSocialLinks social-links" data-v-6aa21345 data-v-0394ad82 data-v-7bc22406><!--[--><a class="VPSocialLink no-icon" href="https://wang-phil.github.io/blog/feed.rss" aria-label="RSS" target="_blank" rel="noopener" data-v-7bc22406 data-v-bd121fe5><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 448 512"><title>RSS</title><path d="M400 32H48C21.49 32 0 53.49 0 80v352c0 26.51 21.49 48 48 48h352c26.51 0 48-21.49 48-48V80c0-26.51-21.49-48-48-48zM112 416c-26.51 0-48-21.49-48-48s21.49-48 48-48s48 21.49 48 48s-21.49 48-48 48zm157.533 0h-34.335c-6.011 0-11.051-4.636-11.442-10.634c-5.214-80.05-69.243-143.92-149.123-149.123c-5.997-.39-10.633-5.431-10.633-11.441v-34.335c0-6.535 5.468-11.777 11.994-11.425c110.546 5.974 198.997 94.536 204.964 204.964c.352 6.526-4.89 11.994-11.425 11.994zm103.027 0h-34.334c-6.161 0-11.175-4.882-11.427-11.038c-5.598-136.535-115.204-246.161-251.76-251.76C68.882 152.949 64 147.935 64 141.774V107.44c0-6.454 5.338-11.664 11.787-11.432c167.83 6.025 302.21 141.191 308.205 308.205c.232 6.449-4.978 11.787-11.432 11.787z" fill="currentColor"></path></svg></a><a class="VPSocialLink no-icon" href="https://github.com/Wang-Phil" aria-label="github" target="_blank" rel="noopener" data-v-7bc22406 data-v-bd121fe5><span class="vpi-social-github"></span></a><!--]--></div><div class="VPFlyout VPNavBarExtra extra" data-v-6aa21345 data-v-bb2aa2f0 data-v-cf11d7a2><button type="button" class="button" aria-haspopup="true" aria-expanded="false" aria-label="extra navigation" data-v-cf11d7a2><span class="vpi-more-horizontal icon" data-v-cf11d7a2></span></button><div class="menu" data-v-cf11d7a2><div class="VPMenu" data-v-cf11d7a2 data-v-b98bc113><!----><!--[--><!--[--><!----><div class="group" data-v-bb2aa2f0><div class="item appearance" data-v-bb2aa2f0><p class="label" data-v-bb2aa2f0>Appearance</p><div class="appearance-action" data-v-bb2aa2f0><button class="VPSwitch VPSwitchAppearance" type="button" role="switch" title aria-checked="false" data-v-bb2aa2f0 data-v-5337faa4 data-v-1d5665e3><span class="check" data-v-1d5665e3><span class="icon" data-v-1d5665e3><!--[--><span class="vpi-sun sun" data-v-5337faa4></span><span class="vpi-moon moon" data-v-5337faa4></span><!--]--></span></span></button></div></div></div><div class="group" data-v-bb2aa2f0><div class="item social-links" data-v-bb2aa2f0><div class="VPSocialLinks social-links-list" data-v-bb2aa2f0 data-v-7bc22406><!--[--><a class="VPSocialLink no-icon" href="https://wang-phil.github.io/blog/feed.rss" aria-label="RSS" target="_blank" rel="noopener" data-v-7bc22406 data-v-bd121fe5><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 448 512"><title>RSS</title><path d="M400 32H48C21.49 32 0 53.49 0 80v352c0 26.51 21.49 48 48 48h352c26.51 0 48-21.49 48-48V80c0-26.51-21.49-48-48-48zM112 416c-26.51 0-48-21.49-48-48s21.49-48 48-48s48 21.49 48 48s-21.49 48-48 48zm157.533 0h-34.335c-6.011 0-11.051-4.636-11.442-10.634c-5.214-80.05-69.243-143.92-149.123-149.123c-5.997-.39-10.633-5.431-10.633-11.441v-34.335c0-6.535 5.468-11.777 11.994-11.425c110.546 5.974 198.997 94.536 204.964 204.964c.352 6.526-4.89 11.994-11.425 11.994zm103.027 0h-34.334c-6.161 0-11.175-4.882-11.427-11.038c-5.598-136.535-115.204-246.161-251.76-251.76C68.882 152.949 64 147.935 64 141.774V107.44c0-6.454 5.338-11.664 11.787-11.432c167.83 6.025 302.21 141.191 308.205 308.205c.232 6.449-4.978 11.787-11.432 11.787z" fill="currentColor"></path></svg></a><a class="VPSocialLink no-icon" href="https://github.com/Wang-Phil" aria-label="github" target="_blank" rel="noopener" data-v-7bc22406 data-v-bd121fe5><span class="vpi-social-github"></span></a><!--]--></div></div></div><!--]--><!--]--></div></div></div><!--[--><!--]--><button type="button" class="VPNavBarHamburger hamburger" aria-label="mobile navigation" aria-expanded="false" aria-controls="VPNavScreen" data-v-6aa21345 data-v-e5dd9c1c><span class="container" data-v-e5dd9c1c><span class="top" data-v-e5dd9c1c></span><span class="middle" data-v-e5dd9c1c></span><span class="bottom" data-v-e5dd9c1c></span></span></button></div></div></div></div><div class="divider" data-v-6aa21345><div class="divider-line" data-v-6aa21345></div></div></div><!----></header><div class="VPLocalNav has-sidebar empty" data-v-5d98c3a5 data-v-a6f0e41e><div class="container" data-v-a6f0e41e><button class="menu" aria-expanded="false" aria-controls="VPSidebarNav" data-v-a6f0e41e><span class="vpi-align-left menu-icon" data-v-a6f0e41e></span><span class="menu-text" data-v-a6f0e41e>Menu</span></button><div class="VPLocalNavOutlineDropdown" style="--vp-vh:0px;" data-v-a6f0e41e data-v-8a42e2b4><button data-v-8a42e2b4>Return to top</button><!----></div></div></div><aside class="VPSidebar" data-v-5d98c3a5 data-v-319d5ca6><div class="curtain" data-v-319d5ca6></div><nav class="nav" id="VPSidebarNav" aria-labelledby="sidebar-aria-label" tabindex="-1" data-v-319d5ca6><span class="visually-hidden" id="sidebar-aria-label" data-v-319d5ca6> Sidebar Navigation </span><!--[--><!--]--><!--[--><div class="no-transition group" data-v-c40bc020><section class="VPSidebarItem level-0" data-v-c40bc020 data-v-b3fd67f8><div class="item" role="button" tabindex="0" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><h2 class="text" data-v-b3fd67f8>测试开发</h2><!----></div><div class="items" data-v-b3fd67f8><!--[--><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/test-development-notes.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>测试开发入门笔记</p><!--]--></a><!----></div><!----></div><!--]--></div></section></div><div class="no-transition group" data-v-c40bc020><section class="VPSidebarItem level-0 collapsible collapsed" data-v-c40bc020 data-v-b3fd67f8><div class="item" role="button" tabindex="0" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><h2 class="text" data-v-b3fd67f8>Go</h2><div class="caret" role="button" aria-label="toggle section" tabindex="0" data-v-b3fd67f8><span class="vpi-chevron-right caret-icon" data-v-b3fd67f8></span></div></div><div class="items" data-v-b3fd67f8><!--[--><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/go-basics.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>Go 语言基础</p><!--]--></a><!----></div><!----></div><!--]--></div></section></div><div class="no-transition group" data-v-c40bc020><section class="VPSidebarItem level-0 collapsible collapsed has-active" data-v-c40bc020 data-v-b3fd67f8><div class="item" role="button" tabindex="0" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><h2 class="text" data-v-b3fd67f8>JavaSE</h2><div class="caret" role="button" aria-label="toggle section" tabindex="0" data-v-b3fd67f8><span class="vpi-chevron-right caret-icon" data-v-b3fd67f8></span></div></div><div class="items" data-v-b3fd67f8><!--[--><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/145325179.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>Java多线程</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/138013718.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>Java反射（reflection）java很多框架的底层都需要用到反射，至于API使用的话，还算简单，主要是类加载过程和反射机制的一个底层机制要了解一下</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/137655187.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>java网络编程，主要掌握TCP网络编程，UDP仅做了解</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/136960681.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>栈和队列（Java实现）</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/136768003.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>IO流（主要是记住四大类InputStream，OutputStream、Reader和Writer，其他都是他们的子类）</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/136683694.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>java多线程（主要是如何创建线程，多线程，以及多线程的同步机制，同步机制主要是通过锁实现，就是synchronized关键字）</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/136607379.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>Java泛型的使用</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/136596597.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>Collection集合（非常重要的一章，涉及到List、Set、Map，HashMap的底层源码分析，面试基本必问）</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/136500815.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>java常用类（重点是Arrays类，装箱以及拆箱，String，StringBuffer，StringBuilder等）</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/135414350.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>Java异常和异常处理（主要是try-catch的掌握）</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/135395676.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>枚举与注解（枚举可以重点看一下，注解还是比较简单的）</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/135372309.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>IDEA断点调试</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/135372189.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>面向对象编程（高级）</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/135207909.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>java面向对象编程（中级）</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/135175976.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>IDEA必备常用快捷键</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/135162765.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>Java面向对象（初级）</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/135097149.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>Java基础知识回顾</p><!--]--></a><!----></div><!----></div><!--]--></div></section></div><div class="no-transition group" data-v-c40bc020><section class="VPSidebarItem level-0 collapsible collapsed" data-v-c40bc020 data-v-b3fd67f8><div class="item" role="button" tabindex="0" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><h2 class="text" data-v-b3fd67f8>Java集合</h2><div class="caret" role="button" aria-label="toggle section" tabindex="0" data-v-b3fd67f8><span class="vpi-chevron-right caret-icon" data-v-b3fd67f8></span></div></div><div class="items" data-v-b3fd67f8><!--[--><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/144488208.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>Utils 的一些总结</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/144487820.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>Java Stream 流的使用</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/142853149.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>Collection 集合框架</p><!--]--></a><!----></div><!----></div><!--]--></div></section></div><div class="no-transition group" data-v-c40bc020><section class="VPSidebarItem level-0 collapsible collapsed" data-v-c40bc020 data-v-b3fd67f8><div class="item" role="button" tabindex="0" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><h2 class="text" data-v-b3fd67f8>数据结构和算法</h2><div class="caret" role="button" aria-label="toggle section" tabindex="0" data-v-b3fd67f8><span class="vpi-chevron-right caret-icon" data-v-b3fd67f8></span></div></div><div class="items" data-v-b3fd67f8><!--[--><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/143808836.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>LeetCode Hot 100 题解[java版本，冲大厂]</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/134888517.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>HASH以及leetcode刷题</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/134810799.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>链表知识点leetcode刷题</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/134754528.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>差分数组相关知识点以及刷题</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/134064599.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>数组知识点以及leetcode刷题</p><!--]--></a><!----></div><!----></div><!--]--></div></section></div><div class="no-transition group" data-v-c40bc020><section class="VPSidebarItem level-0 collapsible collapsed" data-v-c40bc020 data-v-b3fd67f8><div class="item" role="button" tabindex="0" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><h2 class="text" data-v-b3fd67f8>redis</h2><div class="caret" role="button" aria-label="toggle section" tabindex="0" data-v-b3fd67f8><span class="vpi-chevron-right caret-icon" data-v-b3fd67f8></span></div></div><div class="items" data-v-b3fd67f8><!--[--><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/143532901.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>redis缓存问题</p><!--]--></a><!----></div><!----></div><!--]--></div></section></div><div class="no-transition group" data-v-c40bc020><section class="VPSidebarItem level-0 collapsible collapsed" data-v-c40bc020 data-v-b3fd67f8><div class="item" role="button" tabindex="0" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><h2 class="text" data-v-b3fd67f8>JavaWeb</h2><div class="caret" role="button" aria-label="toggle section" tabindex="0" data-v-b3fd67f8><span class="vpi-chevron-right caret-icon" data-v-b3fd67f8></span></div></div><div class="items" data-v-b3fd67f8><!--[--><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/142965812.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>最新版 Winows下如何安装Redis？</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/139348163.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>redis windows环境下的部署安装</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/138292927.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>Maven介绍 主要包括Maven的基本介绍，作用，以及对应的Maven模型，可以对Maven有一个基本的了解</p><!--]--></a><!----></div><!----></div><!--]--></div></section></div><div class="no-transition group" data-v-c40bc020><section class="VPSidebarItem level-0 collapsible collapsed" data-v-c40bc020 data-v-b3fd67f8><div class="item" role="button" tabindex="0" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><h2 class="text" data-v-b3fd67f8>Python机器学习入门</h2><div class="caret" role="button" aria-label="toggle section" tabindex="0" data-v-b3fd67f8><span class="vpi-chevron-right caret-icon" data-v-b3fd67f8></span></div></div><div class="items" data-v-b3fd67f8><!--[--><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/140335789.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>tmux使用教程</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/140333409.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>断开SSH连接后继续执行任务</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/136968718.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>搭建一个简单的网络结构（Pytorch实现二分类）</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/136759206.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>服务器机器学习环境搭建（包括AanConda的安装和Pytorch的安装）</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/132715945.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>Numpy知识点回顾与学习</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/132599795.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>Python基础知识学习与回顾</p><!--]--></a><!----></div><!----></div><!--]--></div></section></div><div class="no-transition group" data-v-c40bc020><section class="VPSidebarItem level-0 collapsible collapsed" data-v-c40bc020 data-v-b3fd67f8><div class="item" role="button" tabindex="0" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><h2 class="text" data-v-b3fd67f8>工程工具与算法</h2><div class="caret" role="button" aria-label="toggle section" tabindex="0" data-v-b3fd67f8><span class="vpi-chevron-right caret-icon" data-v-b3fd67f8></span></div></div><div class="items" data-v-b3fd67f8><!--[--><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/136950782.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>Git常用操作命令</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/136949803.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>VSCode 连接远程 GitHub仓库 教程</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/120693196.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>力扣C语言hash表解决DNA序列重复问题</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/120576493.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>国庆每日一题，旅游的终点是哪个？</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/120499473.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>算法：位运算实现整数相加（不使用+，-）</p><!--]--></a><!----></div><!----></div><!--]--></div></section></div><div class="no-transition group" data-v-c40bc020><section class="VPSidebarItem level-0 collapsible collapsed" data-v-c40bc020 data-v-b3fd67f8><div class="item" role="button" tabindex="0" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><h2 class="text" data-v-b3fd67f8>分布式与人工智能考试复习</h2><div class="caret" role="button" aria-label="toggle section" tabindex="0" data-v-b3fd67f8><span class="vpi-chevron-right caret-icon" data-v-b3fd67f8></span></div></div><div class="items" data-v-b3fd67f8><!--[--><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/135460025.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>2023年 吉林大学 分布计算系统 期末真题（回忆版）</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/135445756.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>吉林大学 分布计算系统 ppt文字版</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/135445498.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>吉林大学分布式计算系统题目解析</p><!--]--></a><!----></div><!----></div><!--]--></div></section></div><div class="no-transition group" data-v-c40bc020><section class="VPSidebarItem level-0 collapsible collapsed" data-v-c40bc020 data-v-b3fd67f8><div class="item" role="button" tabindex="0" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><h2 class="text" data-v-b3fd67f8>考研经历</h2><div class="caret" role="button" aria-label="toggle section" tabindex="0" data-v-b3fd67f8><span class="vpi-chevron-right caret-icon" data-v-b3fd67f8></span></div></div><div class="items" data-v-b3fd67f8><!--[--><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/129869615.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>2023|吉大计算机专硕|分数：403|双非一战上岸</p><!--]--></a><!----></div><!----></div><!--]--></div></section></div><div class="no-transition group" data-v-c40bc020><section class="VPSidebarItem level-0 collapsible collapsed" data-v-c40bc020 data-v-b3fd67f8><div class="item" role="button" tabindex="0" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><h2 class="text" data-v-b3fd67f8>吉大计算机网络复试</h2><div class="caret" role="button" aria-label="toggle section" tabindex="0" data-v-b3fd67f8><span class="vpi-chevron-right caret-icon" data-v-b3fd67f8></span></div></div><div class="items" data-v-b3fd67f8><!--[--><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/129692560.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>计算机网络名词解释和简答题总结</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/129396838.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>计算机网络（第三版） 胡亮 课后习题 第七章答案</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/129375873.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>计算机网络（第三版） 胡亮 课后习题 第六章答案</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/129357864.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>计算机网络（第三版） 胡亮 课后习题 第五章答案</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/129277502.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>计算机网络（第三版） 胡亮 第四章知识点总结</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/129255886.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>计算机网络（第三版） 胡亮 课后习题第四章答案</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/129119346.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>计算机网络（第三版） 胡亮 课后习题第三章答案</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/128984296.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>计算机网络（第三版） 胡亮 课后习题第二章答案</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/128919204.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>计算机网络（第三版） 胡亮 课后习题第一章答案</p><!--]--></a><!----></div><!----></div><!--]--></div></section></div><div class="no-transition group" data-v-c40bc020><section class="VPSidebarItem level-0 collapsible collapsed" data-v-c40bc020 data-v-b3fd67f8><div class="item" role="button" tabindex="0" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><h2 class="text" data-v-b3fd67f8>吉大操作系统复试</h2><div class="caret" role="button" aria-label="toggle section" tabindex="0" data-v-b3fd67f8><span class="vpi-chevron-right caret-icon" data-v-b3fd67f8></span></div></div><div class="items" data-v-b3fd67f8><!--[--><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/129685168.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>操作系统名词解释以及简单题总结</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/129133202.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>计算机操作系统 左万利 第三章课后习题答案</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/128938369.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>计算机操作系统 左万利 第二章课后习题答案</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/128925884.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>计算机操作系统 左万利 第一章课后习题答案</p><!--]--></a><!----></div><!----></div><!--]--></div></section></div><div class="no-transition group" data-v-c40bc020><section class="VPSidebarItem level-0 collapsible collapsed" data-v-c40bc020 data-v-b3fd67f8><div class="item" role="button" tabindex="0" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><h2 class="text" data-v-b3fd67f8>吉大数据结构复习</h2><div class="caret" role="button" aria-label="toggle section" tabindex="0" data-v-b3fd67f8><span class="vpi-chevron-right caret-icon" data-v-b3fd67f8></span></div></div><div class="items" data-v-b3fd67f8><!--[--><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/128307708.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>吉大数据结构简答题总结</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/128260561.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>c程序设计总结（红皮书+真题）</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/128260433.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>排序 算法 总结</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/128243725.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>图 算法 大总结</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/128167020.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>树大总结（王道+红皮书）</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/128140418.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>数组与字符串总结</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/128139077.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>堆栈队列应用</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/128089460.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>链表大总结（王道加红皮书）</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/128058361.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>14 软专</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/128044947.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>15 软专</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/128027879.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>16 软专</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/128010311.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>17 软专</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/127992145.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>18 软专</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/127974169.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>10 计专</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/127972416.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>12 计专</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/127968959.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>13 计专</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/127956291.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>14 计专</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/127930353.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>15 计专</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/127911286.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>16 计专</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/127892954.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>17 计专</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/127837073.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>18 计专</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/127814670.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>19 软专</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/127796901.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>19 计专</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/127778928.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>20 软专</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/127776165.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>20 计专</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/127758205.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>21 软专</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/127738155.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>21 计专</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/127707745.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>22 软专</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/127699417.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>22 计专</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/127679036.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>17 软学</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/127678773.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>18 软学</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/127678606.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>图 大总结</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/127562646.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>08 计学</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/127541907.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>12 计学</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/127504774.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>13 计学</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/127468341.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>14 计学</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/127455727.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>15 计学</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/127437337.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>16 计学</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/127417479.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>17 计学</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/127398488.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>18 计学</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/127377949.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>19 计学</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/127329085.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>20 软学</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/127292787.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>21 软学</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/127292654.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>21 计学</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/127233802.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>22 软学</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/127215675.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>22 计学</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/127154118.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>排序的基本操作</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/127097000.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>图的基本操作</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/126860031.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>二叉树以及二叉排序树的基本操作代码</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/126754929.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>堆栈队列基本操作</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/126735763.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>双链表基本操作</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/126735691.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>链表基本操作</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/126714648.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>数据结构线性表基本操作</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/121481003.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>十字链表实现稀疏矩阵系列2----输出十字链表</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/121454540.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>十字链表实现稀疏矩阵系列1-----插入元素</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/121415507.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>十字链表实现稀疏矩阵，包含十二大功能</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/120541339.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>力扣数据结构入门题目：合并两个有序的数组</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-b3fd67f8><div class="item" data-v-b3fd67f8><div class="indicator" data-v-b3fd67f8></div><a class="VPLink link link" href="/blog/tech/csdn/120519425.html" data-v-b3fd67f8><!--[--><p class="text" data-v-b3fd67f8>数据结构入门练习第一题：判断是否有重复元素</p><!--]--></a><!----></div><!----></div><!--]--></div></section></div><!--]--><!--[--><!--]--></nav></aside><div class="VPContent has-sidebar" id="VPContent" data-v-5d98c3a5 data-v-1428d186><div class="VPDoc has-sidebar has-aside" data-v-1428d186 data-v-39a288b8><!--[--><!--]--><div class="container" data-v-39a288b8><div class="aside" data-v-39a288b8><div class="aside-curtain" data-v-39a288b8></div><div class="aside-container" data-v-39a288b8><div class="aside-content" data-v-39a288b8><div class="VPDocAside" data-v-39a288b8 data-v-3f215769><!--[--><!--]--><!--[--><!--]--><nav aria-labelledby="doc-outline-aria-label" class="VPDocAsideOutline" data-v-3f215769 data-v-a5bbad30><div class="content" data-v-a5bbad30><div class="outline-marker" data-v-a5bbad30></div><div aria-level="2" class="outline-title" id="doc-outline-aria-label" role="heading" data-v-a5bbad30>On this page</div><ul class="VPDocOutlineItem root" data-v-a5bbad30 data-v-b933a997><!--[--><!--]--></ul></div></nav><!--[--><!--]--><div class="spacer" data-v-3f215769></div><!--[--><!--]--><!----><!--[--><!--]--><!--[--><!--]--></div></div></div></div><div class="content" data-v-39a288b8><div class="content-container" data-v-39a288b8><!--[--><!--]--><main class="main" data-v-39a288b8><div style="position:relative;" class="vp-doc _blog_tech_csdn_135372189" data-v-39a288b8><div><h1 id="面向对象编程-高级" tabindex="-1">面向对象编程（高级） <a class="header-anchor" href="#面向对象编程-高级" aria-label="Permalink to &quot;面向对象编程（高级）&quot;">​</a></h1><blockquote><p>原文：<a href="https://blog.csdn.net/m0_46335449/article/details/135372189" target="_blank" rel="noreferrer">CSDN · Phil_jida</a></p></blockquote><div class="csdn-article"><h3><a id="t0"></a><a id="_0"></a>面向对象编程（高级）</h3><h4><a id="t1"></a><a id="1_2"></a>1、类变量和类方法</h4><h5><a id="1__4"></a>（1） 概念</h5><p>类变量，也称为<strong>静态变量</strong>，是指在类级别声明的变量。它们与特定类相关联，而不是与类的实例（对象）相关联。每个类变量只有一份副本，它<strong>被类的所有实例共享。</strong></p><blockquote><p>static 变量保存在Class实例的尾部。而class对象确实存在堆中，所以，可以认为，static放在堆中</p></blockquote><p><strong>理解：</strong></p><ul><li><code>static</code>变量是同一个类所有对象共享</li><li><code>static</code>类变量，在类加载的时候就生成了</li></ul><p>类方法（静态方法）是与类本身相关联的方法，而不是与类的实例（对象）相关联。它们<strong>可以直接通过类名调用</strong>，<strong>不需要实例化对象。<strong>当方法中</strong>不涉及到任何对象相关的成员，就可以将方法设计成静态方法</strong>，提高开发效率。</p><blockquote><p>举例：比如工具类里面的方法utils，Math类、Arrays类、Collections集合</p></blockquote><h5><a id="2_19"></a>（2）定义</h5><pre><code class="language-java">类变量语法：
+   1、 访问修饰符 static 数据类型 变量名;(推荐)
+   2、 static 访问修饰符 数据类型 变量名;
+
+类方法语法：
+   1、 访问修饰符 static 数据返回类型 方法名（）{};(推荐)
+   2、 static 访问修饰符 数据返回类型 方法名（）{};
+</code></pre><h5><a id="3_31"></a>（3）访问</h5><pre><code class="language-java">类变量访问：
+   1、 类名.类变量名  (推荐)  静态变量的访问修饰符的访问权限和范围和普通变量是一样的。
+   2、 对象名.类变量名
+    
+类方法访问：
+   1、 类名.类方法名  (推荐)  静态变量的访问修饰符的访问权限和范围和普通变量是一样的。
+   2、 对象名.类方法名 
+</code></pre><p><strong>举例：</strong></p><p><strong>类变量：</strong></p><pre><code class="language-java">public class StaticTest {
+    public static void main(String[] args) {
+        //类名.类变量名
+        //类变量是随着类的加载而创建，不用创建对象也可以访问
+        System.out.println(A.name);
+        A a = new A();
+        //通过对象名.类变量名也可以访问
+        System.out.println(a.name);
+    }
+}
+
+class A{
+    //类变量也需要遵循相关的访问权限
+    public static String name = &quot;你好&quot;;
+    //普通属性/普通成员变量/非静态属性/非静态成员变量
+    private int num = 10;
+}
+</code></pre><p><strong>类方法：</strong></p><pre><code class="language-java">public class Student {
+    public static void main(String[] args) {
+        //类.类方法进行调用
+        Stu.Pay(100);
+        Stu.Pay(200);
+        Stu.Show();
+        System.out.println(MyTools.calSum(10,30));
+    }
+}
+
+//开发自己的工具类，可以将方法做成静态的，方便调用
+class MyTools{
+    public static double calSum(double n1, double n2){
+        return n1 + n2;
+    }
+}
+
+class Stu{
+    public static double totalFee = 0;
+    private String name;
+
+    public Stu(String name) {
+        this.name = name;
+    }
+    //1、方法使用static修饰时，该方法就为静态方法
+    //2、静态方法只能访问静态变量
+    public static void Pay(double fee){
+        Stu.totalFee += fee;
+    }
+    public static void Show(){
+        System.out.println(&quot;总学费为&quot;+totalFee);
+    }
+}
+</code></pre><h5><a id="4_105"></a>（4）注意事项和细节</h5><ol><li><p>什么时候需要用类变量</p><p>需要<strong>某个类的所有对象都共享一个变量时</strong>，就可以考虑使用类变量（静态变量）</p></li><li><p>类变量和实例变量（普通变量）的区别</p><p>类变量时类的所有对象共享，实例变量是每个对象共享</p></li><li><p>实例变量不能通过 类名.类变量名，进行访问</p></li><li><p>静态变量是类加载的时候，就创建了，所以不需要实例化对象，也可以访问</p></li><li><p>类变量的声明周期是随着类的加载开始，随着类消亡而销毁</p></li><li><p><strong>静态方法（类方法）只能访问静态成员</strong></p></li><li><p>类方法和普通方法都是随着类的加载而加载，将结构信息存储在方法区，类方法中无<code>this</code>参数，普通方法中隐藏着<code>this</code>参数。<strong>普通方法主要不能直接通过类名.类方法进行调用</strong></p></li><li><p>类方法中不允许使用和对象有关的关键字，比如<code>this</code>和<code>super</code>，普通方法可以</p></li></ol><h5><a id="5_127"></a>（5）类方法与普通方法的对比</h5><div class="table-box"><table><thead><tr><th>特点</th><th>普通方法（实例方法）</th><th>类方法（静态方法）</th></tr></thead><tbody><tr><td>关联实例</td><td>隶属于类的实例，通过实例化对象调用</td><td>不隶属于特定对象实例，直接通过类名调用</td></tr><tr><td>访问实例变量</td><td>可以访问和操作实例变量和实例方法，也可以访问静态方法、静态变量</td><td>不能直接访问实例变量或实例方法，只能访问静态方法和静态变量</td></tr><tr><td><code>this</code>、<code>super</code>关键字</td><td>可以在方法中使用 <code>this</code> 关键字、<code>super</code>关键字</td><td>不能在方法中使用 <code>this</code> 或 <code>super</code> 关键字</td></tr><tr><td>动态绑定</td><td>支持动态绑定，根据对象类型执行方法</td><td>不支持动态绑定，根据类类型执行方法</td></tr><tr><td>非静态上下文</td><td>在对象实例上下文中执行</td><td>在静态上下文中执行</td></tr></tbody></table></div><h4><a id="t2"></a><a id="2main_139"></a>2、理解main方法</h4><pre><code class="language-java">public static void main(String[] args){}
+</code></pre><ol><li><p><code>main</code>方法是虚拟机调用的</p></li><li><p><code>java</code>虚拟机需要调用类的<code>main</code>方法（不同类、不同包），所以该方法的访问权限必须是<code>public</code></p></li><li><p><code>java</code>虚拟机在执行<code>main（）</code>方法的时候不用创建对象，所以该方法是<code>static</code></p></li><li><p>该方法接受<code>String</code>类型的数组参数，该数组中保存执行<code>java</code>命令时传递给所运行的类的参数</p><pre><code class="language-java">java 执行的程序 参数1 参数2 参数3
+</code></pre></li><li><p><code>main</code>方法中，可以直接调用<code>main</code>所在类的静态方法和静态属性，但是不能使用非静态方法和属性，除非创建该类的实例对象之后，才能通过这个对象去访问类的</p></li></ol><p><strong>IDEA如果给main函数传参：</strong></p><p><img src="/blog/assets/e5203abd541eb775b590196a.Cfu67opi.png" alt="在这里插入图片描述" loading="lazy"></p><h4><a id="t3"></a><a id="3_163"></a>3、代码块</h4><h5><a id="1_165"></a>（1）概念</h5><p>代码块是初始化块，属于类中的成员，类似于方法，将逻辑语句封装在方法体重，通过<code>{}</code>包围起来。但与方法不同，没有方法名，参数和返回值，<strong>只有方法体，</strong> 不需要对象或者类显示的调用，而是加载类，或创建对象时隐式的调用。</p><h5><a id="2_169"></a>（2）语法</h5><pre><code class="language-java">[修饰符]{
+    代码
+};
+</code></pre><ol><li>修饰符可选，要么不写，要么就是<code>static</code>，<strong>写了<code>static</code>的代码块叫静态代码块，没有<code>static</code>修饰的，叫普通代码块/非静态代码块</strong></li><li>最后面的分号可写可不写。里面的代码可以是任何的逻辑语句（比如：输入、输出、方法调用，循环，判断等等）</li><li>相当于另外一种形式的构造器（对于构造器的补充机制），可以做初始化的操作，如果多个构造器里面都有重复的雨具，可以抽取到初始化块当中，提高代码的重用性。</li></ol><h5><a id="3_181"></a>（3）注意事项</h5><ol><li><p>静态代码块<code>（static）</code>，作用是对类进行初始化，<strong>随着类的加载而执行</strong>，并且 <strong>只会执行一次</strong>，如果是<strong>普通的代码块，每创建一个对象，就会执行。</strong></p></li><li><p><strong>类什么时候被加载？【重要】</strong></p><ol><li>创建对象实例时（<code>new</code>）</li><li>创建子类对象实例，父类会被加载</li><li>使用类的静态成员时（静态属性、静态方法）</li></ol></li><li><p><strong>普通的代码块，在创建对象实例时，会被隐式的调用。被创建一次，就会被调用一次</strong>。如果只是使用类的静态成员时，普通代码块并不会执行。</p></li><li><p><strong>创建对象时，一个类的调用顺序【重点和难点】：</strong></p><ol><li>调用静态代码块和静态属性的位置（多个则按顺序来）</li><li>调用普通代码块和普通属性（多个按顺序来）</li><li>调用构造方法</li></ol><p><strong>举例：</strong></p><pre><code class="language-java">package JavaEE.chapter08.CodeBlock;
+
+public class CodeBlockDetail02 {
+    public static void main(String args[]){
+        A a = new A();
+    }
+}
+
+class A{
+    private int n2 = getN2();
+    private static int n1 = getN1();
+
+    {
+        System.out.println(&quot;A的普通代码块&quot;);
+    }
+
+    static {
+        System.out.println(&quot;A的静态代码块&quot;);
+    }
+
+    public static int getN1(){
+        System.out.println(&quot;getn1被调用&quot;);
+        return 100;
+    }
+
+    public int getN2(){
+        System.out.println(&quot;A普通方法被调用&quot;);
+        return 200;
+    }
+
+    public A(){
+        System.out.println(&quot;无参构造器&quot;);
+    }
+
+}
+
+/*输出
+getn1被调用
+A的静态代码块
+A普通方法被调用
+A的普通代码块
+无参构造器
+*/
+</code></pre></li><li><p><strong>构造器的最前面隐含了<code>super()</code>和调用普通代码块</strong>，静态相关的代码块，属性初始化在类加载的时，就执行完毕了，因此是优先于构造器和普通代码块执行的。</p><p><strong>举例：</strong></p><pre><code class="language-java">class A{
+    public A(){	//构造器
+        //隐藏的执行要求
+        //(1)super();
+        //(2)调用普通代码块
+        System.out.println(&quot;无参构造器&quot;);
+    }
+}
+</code></pre></li><li><p>创建子类对象时，静态代码块，静态属性初始化，普通代码块，普通属性初始化，构造方法调用顺序：</p><ol><li>父类的静态代码块和静态属性</li><li><strong>子类的静态代码和静态属性</strong></li><li>父类的普通代码块和普通属性</li><li>父类的构造方法</li><li>子类的普通代码块和普通属性</li><li>子类的构造方法</li></ol><p>个人总结：</p><ol><li>类加载（父类-&gt;子类）相关static代码执行</li><li>构造器 <ol><li>super（父类）</li><li>普通代码块</li><li>构造方法</li></ol></li></ol></li><li><p>静态代码块只能调用静态成员，普通方法可以调用任意成员。</p></li></ol><h4><a id="t4"></a><a id="4_283"></a>4、单例设计模式</h4><h5><a id="1_285"></a>（1）设计模式</h5><p>设计模式是在大量的实践中总结和理论化之后优选的代码结构，编程风格，以及解决问题的思考方式。</p><h5><a id="2_289"></a>（2）单例设计模式介绍</h5><ol><li><p>单例设计模式就是在整个的软件系统中，采取一定的方法保证某个类只能存在一个对象实例，并且该类只提供一个取得其对象实例的方法</p></li><li><p>实现方式</p><ol><li><p>饿汉式（还没有用到对象，可能对象已经创建好）</p><ul><li>构造器私有化</li><li>类的内部构造对象</li><li>向外暴露一个静态的公共方法返回对象</li></ul><p>​ <strong>举例：</strong></p><pre><code class="language-java">class GirlFriend {
+    private String name;
+
+    //第一步：将构造器私有化
+    private GirlFriend(String name){
+        this.name = name;
+    }
+
+    //第二步，在类的内部直接创建静态对象
+    private static GirlFriend gf = new GirlFriend(&quot;小红&quot;);
+
+    //第三步：提供一个公共的static方法，返回gf对象
+    public static GirlFriend getInstance(){
+        return gf;
+    }
+
+    @Override
+    public String toString() {
+        return &quot;GirlFriend{&quot; +
+                &quot;name=&#39;&quot; + name + &#39;\&#39;&#39; +
+                &#39;}&#39;;
+    }
+}
+</code></pre></li><li><p>懒汉式（只有当用户使用<code>getInstance</code>的时候，才返回对象，再次调用时，返回是上次创建的cat对象）</p><ul><li>第一步：构造器私有化</li><li>第二步：定义一个新的<code>static</code>静态对象</li><li>第三步：提供一个<code>public</code>的<code>static</code>方法，可以返回一个对象</li></ul><p><strong>举例：</strong></p><pre><code class="language-java">//单例设计模式的懒汉式
+class Cat{
+    private String name;
+    public static int n1 = 999;
+
+    //第一步：构造器私有化
+    private Cat(String name) {
+        System.out.println(&quot;类加载。。。。&quot;);
+        this.name = name;
+    }
+
+    //第二步：定义一个新的static静态对象
+    private static Cat cat;
+
+    //第三步：提供一个public的static方法，可以返回一个Ca对象
+    public static Cat getInstance(){
+        //还没有对象，就创建对象
+        if(cat == null){
+            cat = new Cat(&quot;小花喵&quot;);
+        }
+        return cat;
+    }
+
+    @Override
+    public String toString() {
+        return &quot;Cat{&quot; +
+                &quot;name=&#39;&quot; + name + &#39;\&#39;&#39; +
+                &#39;}&#39;;
+    }
+}
+</code></pre></li></ol></li></ol><h5><a id="3_370"></a>（3）饿汉式和懒汉式对比</h5><ol><li>饿汉式是在类加载的时候就创建了对象实例，而懒汉式是在使用时才创建</li><li>饿汉式不存在线程安全问题，懒汉式存在线程安全问题</li><li>饿汉式存在浪费资源的可能，懒汉式不存在这个问题</li><li><code>javaSE</code>中，<code>java.lang.Runtime</code>是一个经典的单例模式</li></ol><h4><a id="t5"></a><a id="5FINAL__379"></a>5、FINAL 关键字</h4><p><code>final</code> 是 Java 中的一个关键字，它可以确保常量的值不会被修改。对于方法和类，它可以确保方法实现或类结构不会被修改或继承改变，这在某些情况下有助于代码的安全性和性能优化。</p><h5><a id="1final_383"></a>（1）<code>final</code>应用场景</h5><ol><li><strong>对变量使用 <code>final</code></strong>： <ul><li>当应用于变量时，<code>final</code> 关键字表示该变量<strong>只能被赋值一次</strong>。一旦赋值后，就不能再更改。这适用于基本数据类型和对象引用。</li><li>例如：<code>final int x = 10;</code> 声明了一个只能被赋值一次的整数变量 <code>x</code>。</li></ul></li><li><strong>对方法使用 <code>final</code></strong>： <ul><li>当应用于方法时，<code>final</code> 表示该方法<strong>不能被子类重写</strong>（覆盖）。</li><li>例如：<code>final void someMethod() { // do something }</code> 定义了一个不能被子类重写的方法。</li></ul></li><li><strong>对类使用 <code>final</code></strong>： <ul><li>当应用于类时，<code>final</code> 表示该<strong>类不能被继承</strong>，即它是最终的，不能有子类。</li><li>例如：<code>final class MyClass { // class definition }</code> 声明了一个不能被继承的类。</li></ul></li></ol><h5><a id="2_395"></a>（2）注意事项</h5><ol><li><p><code>final</code>修饰的属性又叫做常量，一般用用XX_XX来命名（大写加下划线）</p></li><li><p><code>final</code>修饰的属性必须赋初值，并且以后不能被修改，赋值可以有以下三个地方可以进行：</p><ol><li>定义，例如： <code>public final double TAX_RATE = 0.5;</code></li><li>构造器中</li><li>代码块中</li></ol></li><li><p>如果<code>final</code>修饰的属性是静态的，初始化的位置只能是：</p><ol><li>定义中</li><li><strong>静态代码块中</strong></li></ol></li><li><p>类不是<code>final</code>类，但是含有<code>final</code>方法，方法不能被重写，但是可以被继承</p><p><strong>举例：</strong></p><pre><code class="language-java">public class FinalDetail01 {
+    public static void main(String[] args) {
+        BB bb = new BB();
+        bb.cal();
+    }
+}
+class AA{
+    final public void cal(){
+        System.out.println(&quot;CAL方法&quot;);
+    }
+}
+class BB extends AA{
+
+}
+</code></pre></li><li><p>一般来说，一个类已经是<code>final</code>类了，没有必要再将方法修饰成<code>final</code>方法。（因为已经无法被继承了）</p></li><li><p><code>final</code>不能修饰构造方法（即构造方法）</p></li><li><p><code>final</code>和<code>staic</code>往往搭配使用，效率更高，<strong>不会导致类加载</strong>，底层编译器做了优化处理</p><p><strong>举例：</strong></p><pre><code class="language-java">class Demo{
+    public final static int n1 = 16;
+    static {
+        System.out.println(&quot;这里是类加载，不会被执行&quot;);
+    }
+}
+</code></pre></li><li><p>包装类<code>（Integer，Double，Float，Boolean等都是final）String也是final类</code>。</p></li></ol><h4><a id="t6"></a><a id="6_452"></a>6、抽象类</h4><h5><a id="1_454"></a>（1）介绍</h5><p>当父类的一些方法不能确定时，可以用<code>abstract</code>关键字来修饰该方法，这个方法就是抽象方法，用<code>abstract</code>来修饰该类就是抽象类。抽象类通常用于当我们希望有一个通用的类定义，但其中的某些方法在基类中并不具备实际的实现，而是应该由具体的子类来实现。在框架和设计模式比较多</p><p><strong>举例：</strong></p><pre><code class="language-java">//抽象类不能被实例化，有抽象方法，这个类必须声明为abstract
+abstract class AA{
+    //抽象方法没有方法体
+    public abstract void eat();
+}
+</code></pre><h5><a id="2_468"></a>（2）注意事项</h5><ol><li><p>抽象类不能被实例化</p></li><li><p><strong>抽象类可以没有抽象方法，但是有抽象方法的类一定是抽象类。</strong></p><p><strong>举例：</strong></p><pre><code class="language-java">abstract class BB{
+    public void cal(){
+        System.out.println(&quot;抽象类可以没有抽象方法&quot;);
+    }
+}
+</code></pre></li><li><p><strong>抽象类只能修饰类和方法</strong>，不能修饰属性和其他的类型。</p></li><li><p>抽象类可以有任意成员 <strong>（抽象类本质还是类）</strong>，比如：非抽象方法、构造器、静态属性等。</p><p><strong>举例：</strong></p><pre><code class="language-java">abstract class BB{
+    //属性
+    private String name;
+    //构造器
+    public BB() {
+    }
+    //普通方法
+    public void cal(){
+        System.out.println(&quot;抽象类可以没有抽象方法&quot;);
+    }
+    //抽象方法，没有方法体
+    abstract void hi();
+}
+</code></pre></li><li><p>如果一个类继承了抽象类，则它必须实现抽象类的<strong>所有抽象方法</strong>，除非它自己也声明为<code>abstract</code>类</p><p><strong>举例：</strong></p><pre><code class="language-java">abstract  class E{
+    public abstract void hi();
+    public abstract void sorry();
+}
+//子类必须实现父类的所有抽象方法
+class F extends E{
+    public void hi(){
+        System.out.println(&quot;hi&quot;);
+    }
+    public void sorry() {
+        System.out.println(&quot;sorry&quot;);
+    }
+}
+</code></pre></li><li><p><strong>抽象方法不能用<code>private、final和static</code>来修饰，因为这些关键字是与重写相违背的。</strong></p></li></ol><h5><a id="3_528"></a>（3）抽象类实践-模版设计模式</h5><p>抽象类体现的是一种模版模式的设计，抽象类作为多个子类的通用模板，子类在抽象类的基础上进行扩展，改造，但子类总体会保留抽象类的行为模式。</p><p>可以解决的问题有：</p><ol><li>当功能内部一部分是确定的，一部分是不确定的，这时可以把不确定的部分暴露出去，让子类去实现</li><li>编写一个抽象父类，父类提供多个子类的通用方法，并把一个活多个方法留给子类实现，这个就是模版设计模式。</li></ol><p><strong>举例：</strong></p><pre><code class="language-java">abstract class Template{
+    public abstract void job();
+
+    //一部分抽象，一部分不抽象，可以转变为一个模板，提供给子类实现
+    public void calculate(){
+        long time = System.currentTimeMillis();
+        job();
+        long nowtime = System.currentTimeMillis();
+        System.out.println(&quot;该任务执行时间为：&quot;+(nowtime-time));
+    }
+}
+
+class Cat extends Template{
+    //子类只需要负责实现抽象部分即可
+    public void job(){
+        long sum = 0;
+        for (int i = 0; i &lt; 8000000; i++) {
+            sum += i*2;
+        }
+    }
+}
+
+class Tiger extends Template{
+    //子类只需要负责实现抽象部分即可
+    public void job(){
+        long sum = 0;
+        for (int i = 0; i &lt; 8000000; i++) {
+            sum += i;
+        }
+    }
+}
+</code></pre><h4><a id="t7"></a><a id="7_575"></a>7、接口</h4><h5><a id="1__577"></a>（1） 基本介绍</h5><p>接口就是给出一些没有实现的方法，封装到一起，到某个类需要使用的时候，在根据具体情况把这些方法写出来</p><p><strong>语法：</strong></p><pre><code class="language-java">interface 接口名{
+    //属性
+    //方法
+}
+
+class 类名 implements 接口{
+    //自己属性
+    //自己方法
+    //必须实现的接口的抽象方法
+}
+//Jdk7.0之前，接口里面的所有方法都没有方法体
+//Jdk8.0之后，接口中可以有方法的具体实现（默认方法、或者静态方法）
+</code></pre><p><strong>接口是更加抽象的抽象的类，Jdk8.0之后，接口类里面可以用静态方法，默认方法，可以有具体方法的实现。</strong></p><p><strong>举例：</strong></p><pre><code class="language-java">interface AInterface{
+    public int n1 = 10;
+    //抽象方法
+    public void hi();
+    //使用关键字default修饰之后，可以实现具体的方法
+    default void ok(){
+        System.out.println(&quot;这里可以声明方法&quot;);
+    }
+    //使用static修饰之后，也可以实现具体的方法
+    static void you(){
+        System.out.println(&quot;这里可以声明方法&quot;);
+    }
+}
+
+//需要实现接口类的所有抽象方法
+class A implements AInterface{
+    @Override
+    public void hi() {
+        System.out.println(&quot;实现接口类的抽象方法&quot;);
+    }
+}
+</code></pre><h5><a id="2_626"></a>（2）注意事项</h5><ol><li><p>接口不能被实例化</p></li><li><p>接口中所有的方法都是<code>public</code>方法，接口中的抽象方法，可以不用<code>abstract</code>修饰</p><pre><code class="language-java">void aaa();
+实际上等同于 public abstract void aaa();
+</code></pre></li><li><p><strong>一个普通类实现接口，就必须将该接口的所有方法都实现。而抽象类实现接口，就可以不用实现接口的方法。</strong></p><pre><code class="language-java">interface AInterface{
+    //抽象方法
+    public abstract void hi();
+}
+
+//抽象类可以不用实现抽象方法
+abstract class B implements AInterface{
+}
+</code></pre></li><li><p>一个类可以实现多个接口</p><pre><code class="language-java">interface  AI{}
+interface BI{}
+class BC implements AI, BI{}
+</code></pre></li><li><p>接口中的属性，只能是<code>final</code>，而且是<code>public static final</code>修饰符，比如：<code>int a = 1;</code>实际上是 <code>public static final int a = 1</code><strong>（必须初始化）</strong>，属性访问形式：接口名.属性名</p></li><li><p><strong>接口不能继承其他的类，但是可以继承多个别的接口</strong></p><pre><code class="language-java">interface  AI{}
+interface BI{}
+interface BD extends AI,BI{}
+</code></pre></li><li><p>接口的修饰符，<strong>只能是public或者是默认的，</strong> 这里和普通的类一样</p></li></ol><h5><a id="3_670"></a>（3）接口对比继承</h5><p><strong>接口是对行为的抽象，而继承是对类的抽象。</strong> 当子类继承了父类，就自动拥有父类的功能。如果子类需要扩展功能，可以通过实现接口的方式扩展。可以理解为接口是对单继承机制的一种补充。</p><ol><li>继承的价值：<strong>解决代码的复用性和可维护性</strong>（is - a关系）</li><li>接口的价值：设计好各种规范（方法），让这些类去实现这些诶方法，<strong>更加的灵活。</strong>（like -a 关系）</li><li>接口在一定程度上可以实现代码的解耦（接口规范性+动态绑定）</li></ol><h5><a id="4__678"></a>（4） 接口多态</h5><ol><li><p>接口的多态</p></li><li><p>多态数组</p><p><strong>以上两种举例：</strong></p><pre><code class="language-java">public class InterfacePolyParameter {
+    public static void main(String[] args) {
+        //接口的多态，
+        //接口类型的变量 if01可以指向实现了IF接口的类的对象实例
+        IF if01 = new Monster();
+        if01 = new Car();
+
+        //多态数组
+        IF[] if02 = new IF[2];
+        if02[0] = new Monster();
+        if02[1] = new Car();
+    }
+}
+
+interface IF{}
+class Monster implements IF {}
+class Car implements  IF{}
+</code></pre></li><li><p>接口多态传递</p></li></ol><pre><code class="language-java">public class InterfacePoly {
+    public static void main(String[] args) {
+        //接口类型变量可以指向，实现该接口的类的对象实例
+        IG ig = new Teacher();
+        //IG继承了IH接口，Teacher实现了IG接口，相当于Teacher实现了IH接口，这就是接口的多态传递现象
+        IH ih = new Teacher();
+    }
+}
+interface IH{}
+interface IG extends IH{}
+class Teacher implements IG{}
+</code></pre><h4><a id="t8"></a><a id="8_724"></a>8、内部类【难点和重点】</h4><h5><a id="1_726"></a>（1）基本介绍</h5><p><strong>一个类的内部有完成的嵌套了另外一个类的结构。<strong>被嵌套的类称为内部类<code>（inner class）</code>，嵌套其他类的类称为外部类<code>（outer class）</code>。是</strong>类的第五大成员（属性、方法、构造器、代码块、内部类）</strong>，内部类的最大特点就是可以<strong>直接访问私有属性</strong>，并且可以体现类与类之间的包含关系。在很多源码当中都有大量内部类。</p><p><strong>举例：</strong></p><pre><code class="language-java">//类的五大成员
+class Outer{//外部类
+    //属性
+    private int n1 = 100;
+    
+    //构造器
+    public Outer(int n1) {
+        this.n1 = n1;
+    }
+    //方法
+    public void m1(){
+        System.out.println(&quot;方法&quot;);
+    }
+    //代码块
+    {
+        System.out.println(&quot;代码块...&quot;);
+    }
+    //内部类
+    class Inner{//内部类，在Outer类的内部
+        
+    }
+}
+</code></pre><p><strong>内部类的种类：</strong></p><ol><li>在局部位置（方法/代码块）： <ol><li>局部内部类（有类名）</li><li><strong>匿名内部类（没有类名，重点）</strong></li></ol></li><li>成员位置： <ol><li>成员内部类（没有<code>static</code>修饰）</li><li>静态内部类（有<code>static</code>修饰）</li></ol></li></ol><p><strong>基本语法：</strong></p><pre><code class="language-java">class Outer{//外部类
+    class Inner{//内部类
+    }
+}
+</code></pre><h5><a id="2_775"></a>（2）局部内部类</h5><p>局部内部类是定义在外部类的局部位置，比如方法或者代码块中，并且有类名</p><ol><li>可以直接访问外部类的所有成员，包含私有成员</li><li>不能添加访问修饰符，因为这是一个局部变量，可以使用<code>final</code>，局部变量可以使用<code>final</code></li><li><strong>作用域：仅仅在定义它的方法或者代码块中</strong></li><li>局部内部类—访问----&gt;外部类的成员[访问方式：直接访问]</li><li>外部类—访问—&gt;局部内部类的成员[访问方式：<strong>创建对象后，再访问（必须在作用域内</strong>）]</li><li>外部其他类—不能访问----&gt;局部内部类</li><li>如果外部类与局部内部类的成员重名时，遵循就近访问原则，<strong>如果想访问外部类的成员可以使用[外部类名.this.成员]去访问</strong></li></ol><p><strong>举例：</strong></p><pre><code class="language-java">class Outer02{//外部类
+    private int n1 = 10;
+    private void m2(){}//私有方法
+    public void m1(){//方法
+        //1、局部内部类是定义在外部类的局部位置，通常实在方法里面
+        //3、不能添加访问修饰符，但是可以使用final修饰（不能被继承）
+        //4、作用域：仅仅在方法或代码块中
+        class Inner02{  //局部内部类（本质仍为一个类）
+            private int n1 = 800;
+            public void f1(){
+                //2、可以直接访问外部类的所有成员，包含私有的
+                //5、局部内部类可以直接访问外部类的成员，比如n1，m2()
+                //7、如果外部类和局部内部类的成员重名时，默认遵循就近原则，如果想访问外部类的成员，可以使用 外部类名.this.成员去访问
+                //Outer02.this 的本质就是外部类的对象，哪个对象调用了m1，Outer02.this就是哪个对象
+                System.out.println(&quot;内部类n1= &quot;+n1);
+                System.out.println(&quot;外部类的n1 =&quot;+Outer02.this.n1);
+                m2();
+            }
+        }
+        //6、外部类在方法中，可以创建Inner02对象，然后调用方法即可
+        Inner02 inner02 = new Inner02();
+        inner02.f1();
+    }
+}
+</code></pre><p><strong>注意事项：</strong></p><ul><li>局部内部类定义在方法中/代码块中</li><li>作用域在方法体或者代码块中</li><li>本质仍然是一个类</li></ul><h5><a id="3_822"></a>（3）匿名内部类（重要）</h5><p>匿名内部类是一个没有类名的内部类。<strong>如果一个内部类的对象在一个地方只需要用一次</strong>，那么我们可以使用匿名内部类，它可以简化代码，使得代码更易于阅读。匿名内部类在编译的时候由系统自动用其父类名加<code>$1、$2</code>这样的方式来命名。</p><p>匿名内部类定义在外部类的局部位置，比如方法中，并且没有类名</p><p><strong>基本语法：</strong></p><pre><code class="language-java">new 类或接口(参数列表){
+    类体
+};
+//参数列表会传给类的构造器
+</code></pre><p><strong>举例：</strong></p><pre><code class="language-java">class Outer04{//外部类
+    private int n1 = 10;//属性
+    public void method(){//方法
+        //基于接口的匿名内部类
+        //1、需要A接口，并创建对象
+        //2、传统方法，是写一个类，实现接口，并创建对象
+        //3、只需要使用一次，后面不需要再使用
+        //4、使用匿名内部类简化开发
+        //5、匿名内部类tiger的运行类型为 Outer04$1，编译类型是A
+        //6、匿名内部类的底层实现：
+        /*
+            class Outer04$ implement A{
+                public void cry() {
+                System.out.println(&quot;老虎在叫&quot;);
+                }
+            }
+         */
+        //7、jdk在底层创建匿名内部类Outer04$1,立马就创建了Outer04$01实例，并且把地址返回
+        //8、匿名内部类使用一次就不再使用
+        A tiger = new Tiger(){
+            public void cry() {
+                System.out.println(&quot;老虎在叫&quot;);
+            }
+        };
+        tiger.cry();
+//        A tiger = new Tiger();
+//        tiger.cry();
+    }
+}
+
+interface A{//接口
+    public void cry();
+}
+
+class Tiger implements A{
+    @Override
+    public void cry() {
+        System.out.println(&quot;老虎在叫&quot;);
+    }
+}
+</code></pre><p><strong>注意事项：</strong>（与局部内部类类似）</p><ol><li>语法比较不一样，既有定义类的特征，也有创建对象的特征。</li><li>可以直接访问外部类的所有成员，包含私有成员</li><li>不能添加访问修饰符，因为这是一个局部变量，可以使用<code>final</code>，局部变量可以使用<code>final</code></li><li><strong>作用域：仅仅在定义它的方法或者代码块中</strong></li><li>外部其他类—不能访问----&gt;局部内部类</li><li>如果外部类与局部内部类的成员重名时，遵循就近访问原则，<strong>如果想访问外部类的成员可以使用[外部类名.this.成员]去访问</strong></li></ol><p><strong>实践：</strong></p><pre><code class="language-java">public class AnonymousClassPractice {
+    public static void main(String[] args) {
+        //1、将匿名内部类直接当做实参传入函数当中
+        f1(new Fot() {//软编码模式
+            @Override
+            public void show() {
+                System.out.println(&quot;匿名内部类重写show方法&quot;);
+            }
+        });
+        //正常实现,比较麻烦
+        Example example = new Example();
+        f1(example);
+    }
+
+    public static void f1(Fot fot){
+        fot.show();
+    }
+}
+
+interface Fot{
+    void show();
+}
+
+//硬编码模式
+class Example implements Fot{
+    @Override
+    public void show() {
+        System.out.println(&quot;普通类重写show方法&quot;);
+    }
+}
+</code></pre><h5><a id="4_926"></a>（4）成员内部类</h5><p>成员内部类是创建在外部类的成员位置，没有<code>static</code>修饰</p><p><strong>注意事项</strong>：</p><ol><li>可以直接访问外部类的所有成员，包含私有成员</li><li>可以添加任意的修饰符<code>（public、protected、private、默认）</code>，可以认为这个类就是一个成员</li><li>作用域是和其他类的成员一样，是整个类体</li><li>成员内部类-----访问-----&gt;外部类成员（比如：属性）【访问方式：直接访问】</li><li>外部类------访问------&gt;成员内部类【访问方式：创建对象，再访问】</li><li>外部其他类-----访问-----&gt;成员内部类【两种方式：外部类名.new 内部类名，或者外部类名创建一个方法返回内部类】</li><li>如果外部类和内部类的成员重名时，内部类访问遵循就近原则，如果想访问外部类的成员，可以使用（外部类名.this.成员）去访问</li></ol><p><strong>举例：</strong></p><pre><code class="language-java">public class MemberInnerClass {
+    public static void main(String[] args) {
+        Outer08 outer08 = new Outer08();
+        outer08.t1();
+
+        //外部其他类，访问成员内部类的两种种方式；
+        //第一种方式：把内部类当做外部类的一个成员来使用
+        Outer08.Inner08 inner08 = outer08.new Inner08();
+        inner08.say();
+
+        //第二种方式，在Outer里面创建一个方法，这个方法返回一个内部类地址
+        Outer08.Inner08 inner081 = outer08.getInner08Instance();
+        inner081.say();
+
+    }
+}
+
+class Outer08{
+    private int n1 = 10;
+    public String name = &quot;张三&quot;;
+    //1、内部类是定义在外部类的成员位置
+    //2、可以用public、private、protected修饰
+    //3、作用域在整个类体
+    class Inner08{//成员内部类
+        public void say(){
+            //4、可以访问外部类的所有成员，包含私有的
+            System.out.println(&quot;n1 = &quot;+n1 + &quot; name = &quot;+name);
+        }
+    }
+
+    public void t1(){
+        //5、外部类使用内部类，创建对象，使用他的成员即可
+        Inner08 inner08 = new Inner08();
+        inner08.say();
+    }
+
+    public Inner08 getInner08Instance(){
+        return new Inner08();
+    }
+}
+</code></pre><h5><a id="5_985"></a>（5）静态内部类</h5><p>静态内部类是定义在外部类的成员位置，并且有<code>static</code>修饰，与成员内部类基本没有区别</p><p><strong>注意事项：</strong></p><ol><li>可以直接访问外部类的所有成员，包含私有成员</li><li>可以添加任意的修饰符<code>（public、protected、private、默认）</code>，可以认为这个类就是一个成员</li><li>作用域是和其他类的成员一样，是整个类体</li><li>成员内部类-----访问-----&gt;外部类成员（比如：属性）【访问方式：直接访问】</li><li>外部类------访问------&gt;成员内部类【访问方式：创建对象，再访问】</li><li>外部其他类-----访问-----&gt;成员内部类【两种方式：外部类名.new 内部类名，或者外部类名创建一个方法返回内部类】</li><li>如果外部类和内部类的成员重名时，内部类访问遵循就近原则，如果想访问外部类的成员，可以使用（外部类名.成员）去访问 <strong>【不需要加this】</strong></li></ol></div><hr><p>本文由作者的 CSDN 博客迁移，保留原文内容及 <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0</a> 许可声明。</p></div></div></main><footer class="VPDocFooter" data-v-39a288b8 data-v-e257564d><!--[--><!--]--><div class="edit-info" data-v-e257564d><!----><div class="last-updated" data-v-e257564d><p class="VPLastUpdated" data-v-e257564d data-v-e98dd255>Updated at: <time datetime="2026-12-11T16:07:10.000Z" data-v-e98dd255></time></p></div></div><nav class="prev-next" aria-labelledby="doc-footer-aria-label" data-v-e257564d><span class="visually-hidden" id="doc-footer-aria-label" data-v-e257564d>Pager</span><div class="pager" data-v-e257564d><a class="VPLink link pager-link prev" href="/blog/tech/csdn/135372309.html" data-v-e257564d><!--[--><span class="desc" data-v-e257564d>Previous page</span><span class="title" data-v-e257564d>IDEA断点调试</span><!--]--></a></div><div class="pager" data-v-e257564d><a class="VPLink link pager-link next" href="/blog/tech/csdn/135207909.html" data-v-e257564d><!--[--><span class="desc" data-v-e257564d>Next page</span><span class="title" data-v-e257564d>java面向对象编程（中级）</span><!--]--></a></div></nav></footer><!--[--><!--]--></div></div></div><!--[--><!--]--></div></div><footer class="VPFooter has-sidebar" data-v-5d98c3a5 data-v-e315a0ad><div class="container" data-v-e315a0ad><p class="message" data-v-e315a0ad>Released under the MIT License.</p><p class="copyright" data-v-e315a0ad>Copyright © 2023-present Phil.</p></div></footer><!--[--><!--]--></div></div>
+    <script>window.__VP_HASH_MAP__=JSON.parse("{\"blog_hello-world.md\":\"D5Tl5pS2\",\"blog_index.md\":\"D0-wlebO\",\"index.md\":\"D4YVX2_u\",\"life_index.md\":\"T8j8K_XZ\",\"me_index.md\":\"BtK1WJpM\",\"read_index.md\":\"AzVdpZbo\",\"tech_csdn_120499473.md\":\"Du84PsnW\",\"tech_csdn_120519425.md\":\"Jq4ZEAtI\",\"tech_csdn_120541339.md\":\"CFpSXdky\",\"tech_csdn_120576493.md\":\"CsO495l2\",\"tech_csdn_120693196.md\":\"CLn6h43-\",\"tech_csdn_121415507.md\":\"DjozSM_o\",\"tech_csdn_121454540.md\":\"C_aVt1tq\",\"tech_csdn_121481003.md\":\"UluJVuxm\",\"tech_csdn_126714648.md\":\"frsg6zfB\",\"tech_csdn_126735691.md\":\"C1jRebLF\",\"tech_csdn_126735763.md\":\"DANSF0-9\",\"tech_csdn_126754929.md\":\"ChsV9Lnd\",\"tech_csdn_126860031.md\":\"BMvKwzam\",\"tech_csdn_127097000.md\":\"Jr7a1QjW\",\"tech_csdn_127154118.md\":\"BP1WbK4s\",\"tech_csdn_127215675.md\":\"y8zbCxyO\",\"tech_csdn_127233802.md\":\"BS-75Rh6\",\"tech_csdn_127292654.md\":\"DANuWNLt\",\"tech_csdn_127292787.md\":\"Q1zE578a\",\"tech_csdn_127329085.md\":\"Ciqmxj2A\",\"tech_csdn_127377949.md\":\"DSqNZjVh\",\"tech_csdn_127398488.md\":\"B2hgCTG4\",\"tech_csdn_127417479.md\":\"CE5TKkdo\",\"tech_csdn_127437337.md\":\"Dyv4xaaR\",\"tech_csdn_127455727.md\":\"Cv_Nu4fV\",\"tech_csdn_127468341.md\":\"BSxY_PBc\",\"tech_csdn_127504774.md\":\"CBsZJaOM\",\"tech_csdn_127541907.md\":\"do2k1CAb\",\"tech_csdn_127562646.md\":\"DIMdGqlw\",\"tech_csdn_127678606.md\":\"B5YCQK2d\",\"tech_csdn_127678773.md\":\"CGSObQG3\",\"tech_csdn_127679036.md\":\"DxdAIDq_\",\"tech_csdn_127699417.md\":\"B8vyFiw-\",\"tech_csdn_127707745.md\":\"3M5N3MBK\",\"tech_csdn_127738155.md\":\"JddhO6Cc\",\"tech_csdn_127758205.md\":\"CuDIIvgq\",\"tech_csdn_127776165.md\":\"fGXPBmrS\",\"tech_csdn_127778928.md\":\"CM-ChQig\",\"tech_csdn_127796901.md\":\"CNK-DGu3\",\"tech_csdn_127814670.md\":\"eyfvOGZq\",\"tech_csdn_127837073.md\":\"DzFjEj00\",\"tech_csdn_127892954.md\":\"D6wP5auX\",\"tech_csdn_127911286.md\":\"Cs4ckvTi\",\"tech_csdn_127930353.md\":\"ff5D0ZYB\",\"tech_csdn_127956291.md\":\"BYx_uZ8h\",\"tech_csdn_127968959.md\":\"QA0-l_bF\",\"tech_csdn_127972416.md\":\"BVt6kgyJ\",\"tech_csdn_127974169.md\":\"CzKWmhBC\",\"tech_csdn_127992145.md\":\"Caa-rmUO\",\"tech_csdn_128010311.md\":\"R2JtL06f\",\"tech_csdn_128027879.md\":\"BE2b_hat\",\"tech_csdn_128044947.md\":\"DSK6CHr4\",\"tech_csdn_128058361.md\":\"Bo7llGyP\",\"tech_csdn_128089460.md\":\"PoAAug5F\",\"tech_csdn_128139077.md\":\"BI75AuRc\",\"tech_csdn_128140418.md\":\"BjVxSQRY\",\"tech_csdn_128167020.md\":\"DdRhzl7d\",\"tech_csdn_128243725.md\":\"DpA776xJ\",\"tech_csdn_128260433.md\":\"J5xztt9w\",\"tech_csdn_128260561.md\":\"DnUGOt0L\",\"tech_csdn_128307708.md\":\"D3EpSTYj\",\"tech_csdn_128919204.md\":\"DMiocQAg\",\"tech_csdn_128925884.md\":\"BYLZissf\",\"tech_csdn_128938369.md\":\"DweIzRTK\",\"tech_csdn_128984296.md\":\"CgocyJQv\",\"tech_csdn_129119346.md\":\"CVdux73h\",\"tech_csdn_129133202.md\":\"DBbBFf0Q\",\"tech_csdn_129255886.md\":\"BAoEL3_L\",\"tech_csdn_129277502.md\":\"Dw9fPdBa\",\"tech_csdn_129357864.md\":\"D9K8eZg1\",\"tech_csdn_129375873.md\":\"JK8i6bHs\",\"tech_csdn_129396838.md\":\"DdrqipRO\",\"tech_csdn_129685168.md\":\"Dgxs7EDn\",\"tech_csdn_129692560.md\":\"dIbfsyrg\",\"tech_csdn_129869615.md\":\"CaMpf08d\",\"tech_csdn_132599795.md\":\"Zhck_3Hs\",\"tech_csdn_132715945.md\":\"CGQGr8gQ\",\"tech_csdn_134064599.md\":\"D-DqRK1a\",\"tech_csdn_134754528.md\":\"DXZJyzg5\",\"tech_csdn_134810799.md\":\"DAJgeT96\",\"tech_csdn_134888517.md\":\"B-GrP2av\",\"tech_csdn_135097149.md\":\"CFBxaPRv\",\"tech_csdn_135162765.md\":\"z5qORPnA\",\"tech_csdn_135175976.md\":\"4D5habTw\",\"tech_csdn_135207909.md\":\"CrLzNMpr\",\"tech_csdn_135372189.md\":\"Bo9ex1Ug\",\"tech_csdn_135372309.md\":\"CmNLmHrQ\",\"tech_csdn_135395676.md\":\"fGOOXa5k\",\"tech_csdn_135414350.md\":\"Bdp0Ui0I\",\"tech_csdn_135445498.md\":\"DCnu-406\",\"tech_csdn_135445756.md\":\"BYXNdCGv\",\"tech_csdn_135460025.md\":\"BszVWkp4\",\"tech_csdn_136500815.md\":\"CmA11ITk\",\"tech_csdn_136596597.md\":\"BwfBQCHU\",\"tech_csdn_136607379.md\":\"C8ed1J8p\",\"tech_csdn_136683694.md\":\"DyH0-PSp\",\"tech_csdn_136759206.md\":\"nhZzzhGE\",\"tech_csdn_136768003.md\":\"DrvxIAWn\",\"tech_csdn_136949803.md\":\"Cu68vH_Y\",\"tech_csdn_136950782.md\":\"DkW-OYUN\",\"tech_csdn_136960681.md\":\"DTb0OcBb\",\"tech_csdn_136968718.md\":\"Dg9kGCBk\",\"tech_csdn_137655187.md\":\"CNwW14Mh\",\"tech_csdn_138013718.md\":\"BSiuXEv6\",\"tech_csdn_138292927.md\":\"DRvOjD0o\",\"tech_csdn_139348163.md\":\"vH2kAuTn\",\"tech_csdn_140333409.md\":\"CA04Guw2\",\"tech_csdn_140335789.md\":\"COqL1LWO\",\"tech_csdn_142853149.md\":\"BMgGEQM5\",\"tech_csdn_142965812.md\":\"Cj267OJh\",\"tech_csdn_143532901.md\":\"DxXaQ7Ip\",\"tech_csdn_143808836.md\":\"DGS9Sto0\",\"tech_csdn_144487820.md\":\"3m1kEno4\",\"tech_csdn_144488208.md\":\"BQzMEPhT\",\"tech_csdn_145325179.md\":\"Cmsm9ROT\",\"tech_csdn_index.md\":\"BoJqFHBe\",\"tech_go-basics.md\":\"C9U5OTkd\",\"tech_index.md\":\"CEi10KVJ\",\"tech_test-development-notes.md\":\"B27cqmJq\"}");window.__VP_SITE_DATA__=JSON.parse("{\"lang\":\"en-US\",\"dir\":\"ltr\",\"title\":\"Phil's Blog\",\"description\":\"Inspire Creativity, Enrich Life.\",\"base\":\"/blog/\",\"head\":[],\"router\":{\"prefetchLinks\":true},\"appearance\":true,\"themeConfig\":{\"logo\":{\"src\":\"https://github.com/Wang-Phil.png\",\"style\":{\"borderRadius\":\"50%\"}},\"search\":{\"provider\":\"local\"},\"nav\":[{\"text\":\"Home\",\"link\":\"/\"},{\"text\":\"🧑🏻‍💻 Tech\",\"link\":\"/tech/\"},{\"text\":\"✍🏼 Blog\",\"link\":\"/blog/\"},{\"text\":\"📖 Read\",\"link\":\"/read/\"},{\"text\":\"👋🏻 Life\",\"link\":\"/life/\"},{\"text\":\"⭐️ Me\",\"link\":\"/me/\"}],\"sidebar\":{\"/tech/\":[{\"text\":\"测试开发\",\"items\":[{\"text\":\"测试开发入门笔记\",\"link\":\"/tech/test-development-notes.md\"}]},{\"text\":\"Go\",\"collapsed\":true,\"items\":[{\"text\":\"Go 语言基础\",\"link\":\"/tech/go-basics.md\"}]},{\"text\":\"JavaSE\",\"collapsed\":true,\"items\":[{\"text\":\"Java多线程\",\"link\":\"/tech/csdn/145325179.md\"},{\"text\":\"Java反射（reflection）java很多框架的底层都需要用到反射，至于API使用的话，还算简单，主要是类加载过程和反射机制的一个底层机制要了解一下\",\"link\":\"/tech/csdn/138013718.md\"},{\"text\":\"java网络编程，主要掌握TCP网络编程，UDP仅做了解\",\"link\":\"/tech/csdn/137655187.md\"},{\"text\":\"栈和队列（Java实现）\",\"link\":\"/tech/csdn/136960681.md\"},{\"text\":\"IO流（主要是记住四大类InputStream，OutputStream、Reader和Writer，其他都是他们的子类）\",\"link\":\"/tech/csdn/136768003.md\"},{\"text\":\"java多线程（主要是如何创建线程，多线程，以及多线程的同步机制，同步机制主要是通过锁实现，就是synchronized关键字）\",\"link\":\"/tech/csdn/136683694.md\"},{\"text\":\"Java泛型的使用\",\"link\":\"/tech/csdn/136607379.md\"},{\"text\":\"Collection集合（非常重要的一章，涉及到List、Set、Map，HashMap的底层源码分析，面试基本必问）\",\"link\":\"/tech/csdn/136596597.md\"},{\"text\":\"java常用类（重点是Arrays类，装箱以及拆箱，String，StringBuffer，StringBuilder等）\",\"link\":\"/tech/csdn/136500815.md\"},{\"text\":\"Java异常和异常处理（主要是try-catch的掌握）\",\"link\":\"/tech/csdn/135414350.md\"},{\"text\":\"枚举与注解（枚举可以重点看一下，注解还是比较简单的）\",\"link\":\"/tech/csdn/135395676.md\"},{\"text\":\"IDEA断点调试\",\"link\":\"/tech/csdn/135372309.md\"},{\"text\":\"面向对象编程（高级）\",\"link\":\"/tech/csdn/135372189.md\"},{\"text\":\"java面向对象编程（中级）\",\"link\":\"/tech/csdn/135207909.md\"},{\"text\":\"IDEA必备常用快捷键\",\"link\":\"/tech/csdn/135175976.md\"},{\"text\":\"Java面向对象（初级）\",\"link\":\"/tech/csdn/135162765.md\"},{\"text\":\"Java基础知识回顾\",\"link\":\"/tech/csdn/135097149.md\"}]},{\"text\":\"Java集合\",\"collapsed\":true,\"items\":[{\"text\":\"Utils 的一些总结\",\"link\":\"/tech/csdn/144488208.md\"},{\"text\":\"Java Stream 流的使用\",\"link\":\"/tech/csdn/144487820.md\"},{\"text\":\"Collection 集合框架\",\"link\":\"/tech/csdn/142853149.md\"}]},{\"text\":\"数据结构和算法\",\"collapsed\":true,\"items\":[{\"text\":\"LeetCode Hot 100 题解[java版本，冲大厂]\",\"link\":\"/tech/csdn/143808836.md\"},{\"text\":\"HASH以及leetcode刷题\",\"link\":\"/tech/csdn/134888517.md\"},{\"text\":\"链表知识点leetcode刷题\",\"link\":\"/tech/csdn/134810799.md\"},{\"text\":\"差分数组相关知识点以及刷题\",\"link\":\"/tech/csdn/134754528.md\"},{\"text\":\"数组知识点以及leetcode刷题\",\"link\":\"/tech/csdn/134064599.md\"}]},{\"text\":\"redis\",\"collapsed\":true,\"items\":[{\"text\":\"redis缓存问题\",\"link\":\"/tech/csdn/143532901.md\"}]},{\"text\":\"JavaWeb\",\"collapsed\":true,\"items\":[{\"text\":\"最新版 Winows下如何安装Redis？\",\"link\":\"/tech/csdn/142965812.md\"},{\"text\":\"redis windows环境下的部署安装\",\"link\":\"/tech/csdn/139348163.md\"},{\"text\":\"Maven介绍 主要包括Maven的基本介绍，作用，以及对应的Maven模型，可以对Maven有一个基本的了解\",\"link\":\"/tech/csdn/138292927.md\"}]},{\"text\":\"Python机器学习入门\",\"collapsed\":true,\"items\":[{\"text\":\"tmux使用教程\",\"link\":\"/tech/csdn/140335789.md\"},{\"text\":\"断开SSH连接后继续执行任务\",\"link\":\"/tech/csdn/140333409.md\"},{\"text\":\"搭建一个简单的网络结构（Pytorch实现二分类）\",\"link\":\"/tech/csdn/136968718.md\"},{\"text\":\"服务器机器学习环境搭建（包括AanConda的安装和Pytorch的安装）\",\"link\":\"/tech/csdn/136759206.md\"},{\"text\":\"Numpy知识点回顾与学习\",\"link\":\"/tech/csdn/132715945.md\"},{\"text\":\"Python基础知识学习与回顾\",\"link\":\"/tech/csdn/132599795.md\"}]},{\"text\":\"工程工具与算法\",\"collapsed\":true,\"items\":[{\"text\":\"Git常用操作命令\",\"link\":\"/tech/csdn/136950782.md\"},{\"text\":\"VSCode 连接远程 GitHub仓库 教程\",\"link\":\"/tech/csdn/136949803.md\"},{\"text\":\"力扣C语言hash表解决DNA序列重复问题\",\"link\":\"/tech/csdn/120693196.md\"},{\"text\":\"国庆每日一题，旅游的终点是哪个？\",\"link\":\"/tech/csdn/120576493.md\"},{\"text\":\"算法：位运算实现整数相加（不使用+，-）\",\"link\":\"/tech/csdn/120499473.md\"}]},{\"text\":\"分布式与人工智能考试复习\",\"collapsed\":true,\"items\":[{\"text\":\"2023年 吉林大学 分布计算系统 期末真题（回忆版）\",\"link\":\"/tech/csdn/135460025.md\"},{\"text\":\"吉林大学 分布计算系统 ppt文字版\",\"link\":\"/tech/csdn/135445756.md\"},{\"text\":\"吉林大学分布式计算系统题目解析\",\"link\":\"/tech/csdn/135445498.md\"}]},{\"text\":\"考研经历\",\"collapsed\":true,\"items\":[{\"text\":\"2023|吉大计算机专硕|分数：403|双非一战上岸\",\"link\":\"/tech/csdn/129869615.md\"}]},{\"text\":\"吉大计算机网络复试\",\"collapsed\":true,\"items\":[{\"text\":\"计算机网络名词解释和简答题总结\",\"link\":\"/tech/csdn/129692560.md\"},{\"text\":\"计算机网络（第三版） 胡亮 课后习题 第七章答案\",\"link\":\"/tech/csdn/129396838.md\"},{\"text\":\"计算机网络（第三版） 胡亮 课后习题 第六章答案\",\"link\":\"/tech/csdn/129375873.md\"},{\"text\":\"计算机网络（第三版） 胡亮 课后习题 第五章答案\",\"link\":\"/tech/csdn/129357864.md\"},{\"text\":\"计算机网络（第三版） 胡亮 第四章知识点总结\",\"link\":\"/tech/csdn/129277502.md\"},{\"text\":\"计算机网络（第三版） 胡亮 课后习题第四章答案\",\"link\":\"/tech/csdn/129255886.md\"},{\"text\":\"计算机网络（第三版） 胡亮 课后习题第三章答案\",\"link\":\"/tech/csdn/129119346.md\"},{\"text\":\"计算机网络（第三版） 胡亮 课后习题第二章答案\",\"link\":\"/tech/csdn/128984296.md\"},{\"text\":\"计算机网络（第三版） 胡亮 课后习题第一章答案\",\"link\":\"/tech/csdn/128919204.md\"}]},{\"text\":\"吉大操作系统复试\",\"collapsed\":true,\"items\":[{\"text\":\"操作系统名词解释以及简单题总结\",\"link\":\"/tech/csdn/129685168.md\"},{\"text\":\"计算机操作系统 左万利 第三章课后习题答案\",\"link\":\"/tech/csdn/129133202.md\"},{\"text\":\"计算机操作系统 左万利 第二章课后习题答案\",\"link\":\"/tech/csdn/128938369.md\"},{\"text\":\"计算机操作系统 左万利 第一章课后习题答案\",\"link\":\"/tech/csdn/128925884.md\"}]},{\"text\":\"吉大数据结构复习\",\"collapsed\":true,\"items\":[{\"text\":\"吉大数据结构简答题总结\",\"link\":\"/tech/csdn/128307708.md\"},{\"text\":\"c程序设计总结（红皮书+真题）\",\"link\":\"/tech/csdn/128260561.md\"},{\"text\":\"排序 算法 总结\",\"link\":\"/tech/csdn/128260433.md\"},{\"text\":\"图 算法 大总结\",\"link\":\"/tech/csdn/128243725.md\"},{\"text\":\"树大总结（王道+红皮书）\",\"link\":\"/tech/csdn/128167020.md\"},{\"text\":\"数组与字符串总结\",\"link\":\"/tech/csdn/128140418.md\"},{\"text\":\"堆栈队列应用\",\"link\":\"/tech/csdn/128139077.md\"},{\"text\":\"链表大总结（王道加红皮书）\",\"link\":\"/tech/csdn/128089460.md\"},{\"text\":\"14 软专\",\"link\":\"/tech/csdn/128058361.md\"},{\"text\":\"15 软专\",\"link\":\"/tech/csdn/128044947.md\"},{\"text\":\"16 软专\",\"link\":\"/tech/csdn/128027879.md\"},{\"text\":\"17 软专\",\"link\":\"/tech/csdn/128010311.md\"},{\"text\":\"18 软专\",\"link\":\"/tech/csdn/127992145.md\"},{\"text\":\"10 计专\",\"link\":\"/tech/csdn/127974169.md\"},{\"text\":\"12 计专\",\"link\":\"/tech/csdn/127972416.md\"},{\"text\":\"13 计专\",\"link\":\"/tech/csdn/127968959.md\"},{\"text\":\"14 计专\",\"link\":\"/tech/csdn/127956291.md\"},{\"text\":\"15 计专\",\"link\":\"/tech/csdn/127930353.md\"},{\"text\":\"16 计专\",\"link\":\"/tech/csdn/127911286.md\"},{\"text\":\"17 计专\",\"link\":\"/tech/csdn/127892954.md\"},{\"text\":\"18 计专\",\"link\":\"/tech/csdn/127837073.md\"},{\"text\":\"19 软专\",\"link\":\"/tech/csdn/127814670.md\"},{\"text\":\"19 计专\",\"link\":\"/tech/csdn/127796901.md\"},{\"text\":\"20 软专\",\"link\":\"/tech/csdn/127778928.md\"},{\"text\":\"20 计专\",\"link\":\"/tech/csdn/127776165.md\"},{\"text\":\"21 软专\",\"link\":\"/tech/csdn/127758205.md\"},{\"text\":\"21 计专\",\"link\":\"/tech/csdn/127738155.md\"},{\"text\":\"22 软专\",\"link\":\"/tech/csdn/127707745.md\"},{\"text\":\"22 计专\",\"link\":\"/tech/csdn/127699417.md\"},{\"text\":\"17 软学\",\"link\":\"/tech/csdn/127679036.md\"},{\"text\":\"18 软学\",\"link\":\"/tech/csdn/127678773.md\"},{\"text\":\"图 大总结\",\"link\":\"/tech/csdn/127678606.md\"},{\"text\":\"08 计学\",\"link\":\"/tech/csdn/127562646.md\"},{\"text\":\"12 计学\",\"link\":\"/tech/csdn/127541907.md\"},{\"text\":\"13 计学\",\"link\":\"/tech/csdn/127504774.md\"},{\"text\":\"14 计学\",\"link\":\"/tech/csdn/127468341.md\"},{\"text\":\"15 计学\",\"link\":\"/tech/csdn/127455727.md\"},{\"text\":\"16 计学\",\"link\":\"/tech/csdn/127437337.md\"},{\"text\":\"17 计学\",\"link\":\"/tech/csdn/127417479.md\"},{\"text\":\"18 计学\",\"link\":\"/tech/csdn/127398488.md\"},{\"text\":\"19 计学\",\"link\":\"/tech/csdn/127377949.md\"},{\"text\":\"20 软学\",\"link\":\"/tech/csdn/127329085.md\"},{\"text\":\"21 软学\",\"link\":\"/tech/csdn/127292787.md\"},{\"text\":\"21 计学\",\"link\":\"/tech/csdn/127292654.md\"},{\"text\":\"22 软学\",\"link\":\"/tech/csdn/127233802.md\"},{\"text\":\"22 计学\",\"link\":\"/tech/csdn/127215675.md\"},{\"text\":\"排序的基本操作\",\"link\":\"/tech/csdn/127154118.md\"},{\"text\":\"图的基本操作\",\"link\":\"/tech/csdn/127097000.md\"},{\"text\":\"二叉树以及二叉排序树的基本操作代码\",\"link\":\"/tech/csdn/126860031.md\"},{\"text\":\"堆栈队列基本操作\",\"link\":\"/tech/csdn/126754929.md\"},{\"text\":\"双链表基本操作\",\"link\":\"/tech/csdn/126735763.md\"},{\"text\":\"链表基本操作\",\"link\":\"/tech/csdn/126735691.md\"},{\"text\":\"数据结构线性表基本操作\",\"link\":\"/tech/csdn/126714648.md\"},{\"text\":\"十字链表实现稀疏矩阵系列2----输出十字链表\",\"link\":\"/tech/csdn/121481003.md\"},{\"text\":\"十字链表实现稀疏矩阵系列1-----插入元素\",\"link\":\"/tech/csdn/121454540.md\"},{\"text\":\"十字链表实现稀疏矩阵，包含十二大功能\",\"link\":\"/tech/csdn/121415507.md\"},{\"text\":\"力扣数据结构入门题目：合并两个有序的数组\",\"link\":\"/tech/csdn/120541339.md\"},{\"text\":\"数据结构入门练习第一题：判断是否有重复元素\",\"link\":\"/tech/csdn/120519425.md\"}]}],\"/blog/\":[{\"text\":\"碎碎念\",\"items\":[{\"text\":\"博客开张\",\"link\":\"/blog/hello-world.md\"}]}],\"/read/\":[],\"/life/\":[]},\"lastUpdated\":{\"text\":\"Updated at\",\"formatOptions\":{\"dateStyle\":\"full\",\"timeStyle\":\"medium\"}},\"socialLinks\":[{\"icon\":{\"svg\":\"<svg xmlns=\\\"http://www.w3.org/2000/svg\\\" xmlns:xlink=\\\"http://www.w3.org/1999/xlink\\\" viewBox=\\\"0 0 448 512\\\"><title>RSS</title><path d=\\\"M400 32H48C21.49 32 0 53.49 0 80v352c0 26.51 21.49 48 48 48h352c26.51 0 48-21.49 48-48V80c0-26.51-21.49-48-48-48zM112 416c-26.51 0-48-21.49-48-48s21.49-48 48-48s48 21.49 48 48s-21.49 48-48 48zm157.533 0h-34.335c-6.011 0-11.051-4.636-11.442-10.634c-5.214-80.05-69.243-143.92-149.123-149.123c-5.997-.39-10.633-5.431-10.633-11.441v-34.335c0-6.535 5.468-11.777 11.994-11.425c110.546 5.974 198.997 94.536 204.964 204.964c.352 6.526-4.89 11.994-11.425 11.994zm103.027 0h-34.334c-6.161 0-11.175-4.882-11.427-11.038c-5.598-136.535-115.204-246.161-251.76-251.76C68.882 152.949 64 147.935 64 141.774V107.44c0-6.454 5.338-11.664 11.787-11.432c167.83 6.025 302.21 141.191 308.205 308.205c.232 6.449-4.978 11.787-11.432 11.787z\\\" fill=\\\"currentColor\\\"></path></svg>\"},\"link\":\"https://wang-phil.github.io/blog/feed.rss\",\"ariaLabel\":\"RSS\"},{\"icon\":\"github\",\"link\":\"https://github.com/Wang-Phil\"}],\"footer\":{\"message\":\"Released under the MIT License.\",\"copyright\":\"Copyright © 2023-present Phil.\"}},\"locales\":{},\"scrollOffset\":134,\"cleanUrls\":false}");</script>
+    
+  </body>
+</html>

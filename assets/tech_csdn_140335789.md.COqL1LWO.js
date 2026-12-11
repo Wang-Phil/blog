@@ -1,0 +1,24 @@
+import{_ as t,o,c as a,a2 as c}from"./chunks/framework.DZ4hGonn.js";const m=JSON.parse('{"title":"tmux使用教程","description":"","frontmatter":{"title":"tmux使用教程","customTag":"tech>Python机器学习入门","source":"https://blog.csdn.net/m0_46335449/article/details/140335789","date":"2024-07-10 22:18:56"},"headers":[],"relativePath":"tech/csdn/140335789.md","filePath":"tech/csdn/140335789.md","lastUpdated":1797005230000}'),d={name:"tech/csdn/140335789.md"};function l(s,e,n,i,r,u){return o(),a("div",null,[...e[0]||(e[0]=[c(`<h1 id="tmux使用教程" tabindex="-1">tmux使用教程 <a class="header-anchor" href="#tmux使用教程" aria-label="Permalink to &quot;tmux使用教程&quot;">​</a></h1><blockquote><p>原文：<a href="https://blog.csdn.net/m0_46335449/article/details/140335789" target="_blank" rel="noreferrer">CSDN · Phil_jida</a></p></blockquote><div class="csdn-article"><h2><a id="t0"></a><a id="tmux_0"></a>tmux使用教程</h2><h3><a id="t1"></a><a id="tmux_2"></a>tmux简介</h3><p><code>tmux</code>是一个终端复用器，属于常用的开发工具。类似于<code>Session</code>。</p><p>命令行的典型使用方式是，打开一个终端窗口（terminal window，以下简称&quot;窗口&quot;），在里面输入命令。<strong>用户与计算机的这种临时的交互，称为一次&quot;会话&quot;（session）</strong></p><p>会话重要特点：窗口和其中启动的进程<strong>绑定在一起</strong>。打开窗口，会话开始。关闭窗口，会话结束，进程结束。</p><p>这时候就会出现一个问题：打开一个远程窗口之后，可能断电，断网或者不小心点击了关闭会话窗口，进程就自动停止了，但是你的实验很可能没有跑完。</p><p>为了解决这个问题，会话可以和窗口进行解绑。窗口关闭的时候，会话并不会终止。<strong>于是<code>tmux</code>就出现了。</strong></p><p><strong><code>tmux</code>可以实现会话与窗口的解绑。</strong></p><blockquote><p>（1）它允许在单个窗口中，同时访问多个会话。这对于同时运行多个命令行程序很有用。</p><p>（2） 它可以让新窗口&quot;接入&quot;已经存在的会话。</p><p>（3）它允许每个会话有多个连接窗口，因此可以多人实时共享会话。</p><p>（4）它还支持窗口任意的垂直和水平拆分。</p></blockquote><p>类似的终端复用器还有 <code>Screen</code>。<code>Tmux</code> 与它功能相似，但是更易用，也更强大。</p><h3><a id="t2"></a><a id="tmux_26"></a>tmux基本用法</h3><h4><a id="t3"></a><a id="linux_28"></a>linux安装</h4><pre><code class="language-bash">$ conda install tmux
+</code></pre><h4><a id="t4"></a><a id="_34"></a>启动与退出</h4><p>直接输入<code>tmux</code>，就会进入<code>tmux</code>窗口</p><pre><code class="language-bash"> $ tmux
+</code></pre><p>按下<code>Ctrl+d</code>或者显式输入exit命令，就可以退出 <code>Tmux</code> 窗口。</p><pre><code class="language-bash">$ exit
+</code></pre><h4><a id="t5"></a><a id="_48"></a>新建会话</h4><p>第一个启动的 Tmux 窗口，编号是<code>0</code>，第二个窗口的编号是<code>1</code>，以此类推。这些窗口对应的会话，就是 0 号会话、1 号会话。</p><p>使用编号区分会话，不太直观，更好的方法是为会话起名。</p><pre><code class="language-bash">$ tmux new -s &lt;session-name&gt;
+</code></pre><p>上面命令新建一个指定名称的会话。</p><h4><a id="t6"></a><a id="_60"></a>分离会话</h4><p>在 Tmux 窗口中，按下<code>Ctrl+b d</code>或者输入<code>tmux detach</code>命令，就会将当前会话与窗口分离。</p><pre><code class="language-bash">$ tmux detach
+</code></pre><p>上面命令执行后，就会退出当前 Tmux 窗口，但是会话和里面的进程仍然在后台运行。</p><p><code>tmux ls</code>命令可以查看当前所有的 Tmux 会话。</p><h4><a id="t7"></a><a id="_72"></a>查看会话</h4><p><code>tmux ls</code>命令可以查看当前所有的 Tmux 会话。</p><blockquote><pre><code class="language-bash">$ tmux ls
+# or
+$ tmux list-session
+</code></pre></blockquote><h4><a id="t8"></a><a id="_82"></a>接入会话</h4><p><code>tmux attach</code>命令用于重新接入某个已存在的会话。attach可以缩写成a</p><pre><code class="language-bash"># 使用会话编号
+$ tmux attach -t 0
+#or
+$ tmux a -t 0
+
+# 使用会话名称
+$ tmux attach -t &lt;session-name&gt;
+#or
+$ tmux a -t &lt;session-name&gt;
+</code></pre><h4><a id="t9"></a><a id="_98"></a>切换会话</h4><p><code>tmux switch</code>命令用于切换会话。</p><blockquote><pre><code class="language-bash"># 使用会话编号
+$ tmux switch -t 0
+
+# 使用会话名称
+$ tmux switch -t &lt;session-name&gt;
+</code></pre></blockquote><h4><a id="t10"></a><a id="_110"></a>重命名会话</h4><p><code>tmux rename-session</code>命令用于重命名会话。</p><blockquote><pre><code class="language-bash">$ tmux rename-session -t 0 &lt;new-name&gt;
+</code></pre></blockquote><h4><a id="t11"></a><a id="_118"></a>会话快捷键</h4><p>下面是一些会话相关的快捷键。</p><blockquote><ul><li><code>Ctrl+b d</code>：分离当前会话。</li><li><code>Ctrl+b s</code>：列出所有会话。</li><li><code>Ctrl+b $</code>：重命名当前会话。</li></ul></blockquote><h4><a id="t12"></a><a id="_126"></a>查看会话输入记录</h4><p>在会话中，可以查看当前会话记录，需要使用快捷键:<strong><code>ctrl + b [</code></strong></p><h3><a id="t13"></a><a id="_130"></a>最简操作流程</h3><p>综上所述，以下是 Tmux 的最简操作流程。</p><blockquote><ol><li>新建会话<code>tmux new -s my_session</code>。</li><li>在 Tmux 窗口运行所需的程序。</li><li>按下快捷键<code>Ctrl+b d</code>将会话分离。</li><li>下次使用时，重新连接到会话<code>tmux attach-session -t my_session</code>。</li></ol></blockquote><h3><a id="t14"></a><a id="_139"></a>窗口快捷键</h3><p>下面是一些窗口操作的快捷键。</p><blockquote><ul><li><code>Ctrl+b c</code>：创建一个新窗口，状态栏会显示多个窗口的信息。</li><li><code>Ctrl+b p</code>：切换到上一个窗口（按照状态栏上的顺序）。</li><li><code>Ctrl+b n</code>：切换到下一个窗口。</li><li><code>Ctrl+b &lt;number&gt;</code>：切换到指定编号的窗口，其中的<code>&lt;number&gt;</code>是状态栏上的窗口编号。</li><li><code>Ctrl+b w</code>：从列表中选择窗口。</li><li><code>Ctrl+b ,</code>：窗口重命名。</li></ul></blockquote></div><hr><p>本文由作者的 CSDN 博客迁移，保留原文内容及 <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0</a> 许可声明。</p>`,5)])])}const h=t(d,[["render",l]]);export{m as __pageData,h as default};
