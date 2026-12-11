@@ -137,3 +137,37 @@
   --docsearch-primary-color: var(--vp-c-brand-1) !important;
 }
 
+/* Preserve the layout of articles migrated from CSDN, including image notes. */
+.csdn-article {
+  overflow-wrap: anywhere;
+}
+
+.csdn-article img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1.25rem auto;
+}
+
+.csdn-article pre {
+  overflow-x: auto;
+  padding: 1rem;
+  border-radius: 8px;
+  background: var(--vp-code-block-bg);
+  line-height: 1.7;
+  white-space: pre;
+}
+
+.csdn-article pre code {
+  padding: 0;
+  background: transparent;
+  color: var(--vp-code-block-color);
+  white-space: inherit;
+}
+
+.csdn-article table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
