@@ -4,7 +4,7 @@
         <title>Phil's Blog</title>
         <link>https://wang-phil.github.io</link>
         <description>undefined</description>
-        <lastBuildDate>Sun, 28 Jun 2026 09:13:52 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 15:28:53 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <copyright>Copyright (c) 2023-present, Phil</copyright>
@@ -12,7 +12,7 @@
             <title><![CDATA[博客开张]]></title>
             <link>https://wang-phil.github.io/blog/blog/hello-world.html</link>
             <guid>https://wang-phil.github.io/blog/blog/hello-world.html</guid>
-            <pubDate>Sun, 28 Jun 2026 09:10:21 GMT</pubDate>
+            <pubDate>Fri, 11 Dec 2026 15:28:30 GMT</pubDate>
             <description><![CDATA[博客开张
 新博客基于 VitePress 搭建，参考了 华铧's Blog 的结构。
  为什么重建
@@ -33,7 +33,7 @@
             <title><![CDATA[Blog]]></title>
             <link>https://wang-phil.github.io/blog/blog/</link>
             <guid>https://wang-phil.github.io/blog/blog/</guid>
-            <pubDate>Sun, 28 Jun 2026 09:10:21 GMT</pubDate>
+            <pubDate>Fri, 11 Dec 2026 15:28:30 GMT</pubDate>
             <description><![CDATA[日常 Blog 与随笔。]]></description>
             <content:encoded><![CDATA[<h1 id="blog" tabindex="-1">Blog <a class="header-anchor" href="#blog" aria-label="Permalink to &quot;Blog&quot;"></a></h1>
 <p>日常 Blog 与随笔。</p>
@@ -43,7 +43,7 @@
             <title><![CDATA[Life]]></title>
             <link>https://wang-phil.github.io/blog/life/</link>
             <guid>https://wang-phil.github.io/blog/life/</guid>
-            <pubDate>Sun, 28 Jun 2026 09:10:21 GMT</pubDate>
+            <pubDate>Fri, 11 Dec 2026 15:28:30 GMT</pubDate>
             <description><![CDATA[生活记录与随笔。]]></description>
             <content:encoded><![CDATA[<h1 id="life" tabindex="-1">Life <a class="header-anchor" href="#life" aria-label="Permalink to &quot;Life&quot;"></a></h1>
 <p>生活记录与随笔。</p>
@@ -53,7 +53,7 @@
             <title><![CDATA[About Me]]></title>
             <link>https://wang-phil.github.io/blog/me/</link>
             <guid>https://wang-phil.github.io/blog/me/</guid>
-            <pubDate>Sun, 28 Jun 2026 09:10:21 GMT</pubDate>
+            <pubDate>Fri, 11 Dec 2026 15:28:30 GMT</pubDate>
             <description><![CDATA[Self introduction
 - 腾讯测试开发工程师，关注自动化测试、质量工程与测试基础设施。
 - 吉林大学计算机科学与技术学院硕士，东莞理工学院软件工程本科。
@@ -88,30 +88,219 @@
             <title><![CDATA[Read]]></title>
             <link>https://wang-phil.github.io/blog/read/</link>
             <guid>https://wang-phil.github.io/blog/read/</guid>
-            <pubDate>Sun, 28 Jun 2026 09:10:21 GMT</pubDate>
+            <pubDate>Fri, 11 Dec 2026 15:28:30 GMT</pubDate>
             <description><![CDATA[读书笔记与阅读摘录。]]></description>
             <content:encoded><![CDATA[<h1 id="read" tabindex="-1">Read <a class="header-anchor" href="#read" aria-label="Permalink to &quot;Read&quot;"></a></h1>
 <p>读书笔记与阅读摘录。</p>
 ]]></content:encoded>
         </item>
         <item>
+            <title><![CDATA[Go 语言基础]]></title>
+            <link>https://wang-phil.github.io/blog/tech/go-basics.html</link>
+            <guid>https://wang-phil.github.io/blog/tech/go-basics.html</guid>
+            <pubDate>Fri, 11 Dec 2026 15:28:30 GMT</pubDate>
+            <description><![CDATA[Go 环境变量、变量声明、判断与循环、函数、指针、数组和切片的学习笔记。]]></description>
+            <content:encoded><![CDATA[<h1 id="go-语言基础" tabindex="-1">Go 语言基础 <a class="header-anchor" href="#go-语言基础" aria-label="Permalink to &quot;Go 语言基础&quot;"></a></h1>
+<blockquote>
+<p>本文迁移自 <a href="https://blog.csdn.net/m0_46335449/article/details/148147918" target="_blank" rel="noreferrer">CSDN：go语言基础</a>，作者 Phil_jida。迁移时整理了排版，并修正部分笔误与不准确表述。</p>
+</blockquote>
+<h2 id="_1-go-环境变量" tabindex="-1">1 Go 环境变量 <a class="header-anchor" href="#_1-go-环境变量" aria-label="Permalink to &quot;1 Go 环境变量&quot;"></a></h2>
+<h3 id="_1-1-goroot" tabindex="-1">1.1 GOROOT <a class="header-anchor" href="#_1-1-goroot" aria-label="Permalink to &quot;1.1 GOROOT&quot;"></a></h3>
+<p><code>GOROOT</code> 指向 Go 的安装目录，包含编译器、标准库等文件。通常由安装工具配置，无需手动设置。</p>
+<h3 id="_1-2-gopath" tabindex="-1">1.2 GOPATH <a class="header-anchor" href="#_1-2-gopath" aria-label="Permalink to &quot;1.2 GOPATH&quot;"></a></h3>
+<p><code>GOPATH</code> 是 Go 工作空间路径，传统的 GOPATH 模式下有以下目录结构：</p>
+<div class="language-text vp-adaptive-theme"><button title="Copy Code" class="copy"></button><span class="lang">text</span><pre class="shiki shiki-themes github-light github-dark vp-code" tabindex="0" v-pre=""><code><span class="line"><span>.（GOPATH 的路径）</span></span>
+<span class="line"><span>├── bin</span></span>
+<span class="line"><span>├── pkg</span></span>
+<span class="line"><span>└── src</span></span></code></pre>
+</div><ul>
+<li><code>src</code>：存放项目源代码，比如 <code>.go</code>、<code>.c</code>、<code>.h</code>、<code>.s</code> 等。</li>
+<li><code>pkg</code>：传统模式下存放编译生成的包文件；模块缓存通常位于 <code>pkg/mod</code>。</li>
+<li><code>bin</code>：默认存放 <code>go install</code> 安装的可执行文件，也可以通过 <code>GOBIN</code> 指定安装目录。</li>
+</ul>
+<p>在传统 GOPATH 模式下，项目源码放在 <code>src</code> 中，一般一个目录对应一个项目。使用 Go Modules 时，项目可以放在 GOPATH 之外，并通过 <code>go.mod</code> 管理依赖。</p>
+<h4 id="_1-2-1-全局-gopath" tabindex="-1">1.2.1 全局 GOPATH <a class="header-anchor" href="#_1-2-1-全局-gopath" aria-label="Permalink to &quot;1.2.1 全局 GOPATH&quot;"></a></h4>
+<p>可以为多个项目共用一个 GOPATH。</p>
+<h4 id="_1-2-2-项目-gopath" tabindex="-1">1.2.2 项目 GOPATH <a class="header-anchor" href="#_1-2-2-项目-gopath" aria-label="Permalink to &quot;1.2.2 项目 GOPATH&quot;"></a></h4>
+<p>传统模式下，也可以为项目单独设置 GOPATH。使用 Go Modules 时，通常通过项目自己的 <code>go.mod</code> 管理依赖，无需为每个项目设置 GOPATH。</p>
+<h2 id="_2-go-变量声明" tabindex="-1">2 Go 变量声明 <a class="header-anchor" href="#_2-go-变量声明" aria-label="Permalink to &quot;2 Go 变量声明&quot;"></a></h2>
+<p>Go 导入包时，包名和目录名不要求完全一致，但习惯上通常保持一致。</p>
+<h3 id="_2-1-变量定义" tabindex="-1">2.1 变量定义 <a class="header-anchor" href="#_2-1-变量定义" aria-label="Permalink to &quot;2.1 变量定义&quot;"></a></h3>
+<div class="language-go vp-adaptive-theme"><button title="Copy Code" class="copy"></button><span class="lang">go</span><pre class="shiki shiki-themes github-light github-dark vp-code" tabindex="0" v-pre=""><code><span class="line"><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">var</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8"> a </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">int</span></span>
+<span class="line"><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">var</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8"> b </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">float32</span></span>
+<span class="line"><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">var</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8"> c, d </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">float64</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">e, f </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">:=</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> 9</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">, </span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">10</span></span>
+<span class="line"><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">var</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8"> g </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">=</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> "Ricardo"</span></span></code></pre>
+</div><p>Go 使用 <code>var</code> 声明变量，类型写在变量名之后，也允许一次定义多个变量并同时赋值。</p>
+<p>另一种方式是使用短变量声明 <code>:=</code>，无需写 <code>var</code>，Go 会根据右侧的值推导类型。短变量声明只能用于函数内部。</p>
+<blockquote>
+<p>Go 是静态强类型语言，每个变量都有确定的类型，不能随意存储其他类型的数据。</p>
+</blockquote>
+<h3 id="_2-2-匿名变量" tabindex="-1">2.2 匿名变量 <a class="header-anchor" href="#_2-2-匿名变量" aria-label="Permalink to &quot;2.2 匿名变量&quot;"></a></h3>
+<p>空白标识符 <code>_</code> 可以用于忽略不需要的值。比如函数返回多个值，而我们只需要其中一部分，就可以用 <code>_</code> 占位；它不会创建一个可供后续读取的变量。</p>
+<div class="language-go vp-adaptive-theme"><button title="Copy Code" class="copy"></button><span class="lang">go</span><pre class="shiki shiki-themes github-light github-dark vp-code" tabindex="0" v-pre=""><code><span class="line"><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">func</span><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0"> main</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">() {</span></span>
+<span class="line"><span style="--shiki-light:#6A737D;--shiki-dark:#6A737D">    // 仅需要第二个返回值，使用空白标识符忽略第一、第三个返回值。</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">    _, v, _ </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">:=</span><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0"> getData</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">()</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">    fmt.</span><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">Println</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">(v)</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="--shiki-light:#6A737D;--shiki-dark:#6A737D">// 返回三个值的函数。</span></span>
+<span class="line"><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">func</span><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0"> getData</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">() (</span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">int</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">, </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">int</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">, </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">int</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">) {</span></span>
+<span class="line"><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">    return</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> 2</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">, </span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">4</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">, </span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">8</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">}</span></span></code></pre>
+</div><h3 id="_2-3-常量" tabindex="-1">2.3 常量 <a class="header-anchor" href="#_2-3-常量" aria-label="Permalink to &quot;2.3 常量&quot;"></a></h3>
+<p>在 Go 中，使用 <code>const</code> 定义常量，不能使用 <code>:=</code>。</p>
+<h2 id="_3-判断" tabindex="-1">3 判断 <a class="header-anchor" href="#_3-判断" aria-label="Permalink to &quot;3 判断&quot;"></a></h2>
+<p>Go 的 <code>if</code> 条件不需要小括号，但语句块的大括号是必须的。例如：</p>
+<div class="language-go vp-adaptive-theme"><button title="Copy Code" class="copy"></button><span class="lang">go</span><pre class="shiki shiki-themes github-light github-dark vp-code" tabindex="0" v-pre=""><code><span class="line"><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">func</span><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0"> pow</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">(</span><span style="--shiki-light:#E36209;--shiki-dark:#FFAB70">x</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">, </span><span style="--shiki-light:#E36209;--shiki-dark:#FFAB70">n</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">, </span><span style="--shiki-light:#E36209;--shiki-dark:#FFAB70">lim</span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583"> float64</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">) </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">float64</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8"> {</span></span>
+<span class="line"><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">    if</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8"> v </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">:=</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8"> math.</span><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">Pow</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">(x, n); v </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">&#x3C;</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8"> lim {</span></span>
+<span class="line"><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">        return</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8"> v</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">    }</span></span>
+<span class="line"><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">    return</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8"> lim</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">}</span></span></code></pre>
+</div><p>Go 还可以在判断条件之前执行一个简单语句，用 <code>;</code> 与条件分隔。</p>
+<h2 id="_4-循环" tabindex="-1">4 循环 <a class="header-anchor" href="#_4-循环" aria-label="Permalink to &quot;4 循环&quot;"></a></h2>
+<p>Go 使用 <code>for</code> 表达循环。和判断语句一样，循环条件不需要小括号。</p>
+<div class="language-go vp-adaptive-theme"><button title="Copy Code" class="copy"></button><span class="lang">go</span><pre class="shiki shiki-themes github-light github-dark vp-code" tabindex="0" v-pre=""><code><span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">sum </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">:=</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> 0</span></span>
+<span class="line"><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">for</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8"> i </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">:=</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> 0</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">; i </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">&#x3C;</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> 10</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">; i</span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">++</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8"> {</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">    sum </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">+=</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8"> i</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">}</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">fmt.</span><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">Println</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">(sum)</span></span></code></pre>
+</div><p>省略初始化语句和后置语句，就可以写成类似 <code>while</code> 的循环：</p>
+<div class="language-go vp-adaptive-theme"><button title="Copy Code" class="copy"></button><span class="lang">go</span><pre class="shiki shiki-themes github-light github-dark vp-code" tabindex="0" v-pre=""><code><span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">sum </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">=</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> 1</span></span>
+<span class="line"><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">for</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8"> sum </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">&#x3C;</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> 100</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8"> {</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">    sum </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">+=</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8"> sum</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">}</span></span></code></pre>
+</div><p>这里将 <code>sum</code> 初始化为 <code>1</code>，避免原文中从 <code>0</code> 开始不断翻倍导致的无限循环。</p>
+<p>无限循环可以这样写：</p>
+<div class="language-go vp-adaptive-theme"><button title="Copy Code" class="copy"></button><span class="lang">go</span><pre class="shiki shiki-themes github-light github-dark vp-code" tabindex="0" v-pre=""><code><span class="line"><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">for</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8"> {</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">}</span></span></code></pre>
+</div><h2 id="_5-函数" tabindex="-1">5 函数 <a class="header-anchor" href="#_5-函数" aria-label="Permalink to &quot;5 函数&quot;"></a></h2>
+<h3 id="_5-1-函数的定义" tabindex="-1">5.1 函数的定义 <a class="header-anchor" href="#_5-1-函数的定义" aria-label="Permalink to &quot;5.1 函数的定义&quot;"></a></h3>
+<p>Go 使用 <code>func</code> 定义函数，命名通常采用驼峰形式。</p>
+<blockquote>
+<p>首字母小写的函数只能在包内使用；首字母大写的函数可以导出，在包外通过导入该包调用。可以类比其他语言的私有和公开成员，但 Go 的可见性边界是包。</p>
+</blockquote>
+<p>函数可以不接受参数，也可以接受多个参数。参数列表中，变量名在前，类型在后；返回类型写在参数列表之后。</p>
+<div class="language-go vp-adaptive-theme"><button title="Copy Code" class="copy"></button><span class="lang">go</span><pre class="shiki shiki-themes github-light github-dark vp-code" tabindex="0" v-pre=""><code><span class="line"><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">func</span><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0"> add</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">(</span><span style="--shiki-light:#E36209;--shiki-dark:#FFAB70">x</span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583"> int</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">, </span><span style="--shiki-light:#E36209;--shiki-dark:#FFAB70">y</span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583"> int</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">) </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">int</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8"> {</span></span>
+<span class="line"><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">    return</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8"> x </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">+</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8"> y</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">}</span></span></code></pre>
+</div><p>相邻参数的类型相同时，可以省略前面参数的类型，上面的函数也可以写成：</p>
+<div class="language-go vp-adaptive-theme"><button title="Copy Code" class="copy"></button><span class="lang">go</span><pre class="shiki shiki-themes github-light github-dark vp-code" tabindex="0" v-pre=""><code><span class="line"><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">func</span><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0"> add</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">(</span><span style="--shiki-light:#E36209;--shiki-dark:#FFAB70">x</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">, </span><span style="--shiki-light:#E36209;--shiki-dark:#FFAB70">y</span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583"> int</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">) </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">int</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8"> {</span></span>
+<span class="line"><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">    return</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8"> x </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">+</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8"> y</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">}</span></span></code></pre>
+</div><p>与 C、Java 不同，Go 函数可以返回多个值：</p>
+<div class="language-go vp-adaptive-theme"><button title="Copy Code" class="copy"></button><span class="lang">go</span><pre class="shiki shiki-themes github-light github-dark vp-code" tabindex="0" v-pre=""><code><span class="line"><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">func</span><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0"> swap</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">(</span><span style="--shiki-light:#E36209;--shiki-dark:#FFAB70">a</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">, </span><span style="--shiki-light:#E36209;--shiki-dark:#FFAB70">b</span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583"> string</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">) (</span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">string</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">, </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">string</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">) {</span></span>
+<span class="line"><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">    return</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8"> b, a</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">}</span></span></code></pre>
+</div><p>返回值也可以命名：</p>
+<div class="language-go vp-adaptive-theme"><button title="Copy Code" class="copy"></button><span class="lang">go</span><pre class="shiki shiki-themes github-light github-dark vp-code" tabindex="0" v-pre=""><code><span class="line"><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">func</span><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0"> split</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">(</span><span style="--shiki-light:#E36209;--shiki-dark:#FFAB70">sum</span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583"> int</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">) (</span><span style="--shiki-light:#E36209;--shiki-dark:#FFAB70">x</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">, </span><span style="--shiki-light:#E36209;--shiki-dark:#FFAB70">y</span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583"> int</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">) {</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">    x </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">=</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8"> sum </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">*</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> 4</span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583"> /</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> 9</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">    y </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">=</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8"> sum </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">-</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8"> x</span></span>
+<span class="line"><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">    return</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">}</span></span></code></pre>
+</div><p>命名返回值可以理解为在函数顶部预先声明的变量，不带参数的 <code>return</code> 会返回这些变量的当前值。</p>
+<h3 id="_5-2-defer" tabindex="-1">5.2 defer <a class="header-anchor" href="#_5-2-defer" aria-label="Permalink to &quot;5.2 defer&quot;"></a></h3>
+<p><code>defer</code> 用于推迟函数调用。</p>
+<blockquote>
+<p>延迟调用的参数会在执行 <code>defer</code> 语句时立即求值，而调用本身会在所在函数即将返回时执行。</p>
+</blockquote>
+<p>示例：</p>
+<div class="language-go vp-adaptive-theme"><button title="Copy Code" class="copy"></button><span class="lang">go</span><pre class="shiki shiki-themes github-light github-dark vp-code" tabindex="0" v-pre=""><code><span class="line"><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">func</span><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0"> deferFunc</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">() {</span></span>
+<span class="line"><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">    defer</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8"> fmt.</span><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">Println</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">(</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF">"world"</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">)</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">    fmt.</span><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">Println</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">(</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF">"hello"</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">)</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">}</span></span></code></pre>
+</div><p>执行效果：先打印 <code>hello</code>，再打印 <code>world</code>。</p>
+<p>典型场景包括关闭文件、释放数据库连接等。将资源的获取与清理代码写在一起，可以让代码更整洁，也能降低写完较长业务逻辑后忘记释放资源的概率。</p>
+<h2 id="_6-指针" tabindex="-1">6 指针 <a class="header-anchor" href="#_6-指针" aria-label="Permalink to &quot;6 指针&quot;"></a></h2>
+<p>Go 和 C 一样，使用 <code>&amp;</code> 取地址，使用 <code>*</code> 读取指针指向的值。</p>
+<blockquote>
+<p>与 C 不同，Go 的普通指针不支持指针算术运算。</p>
+</blockquote>
+<h2 id="_7-数组" tabindex="-1">7 数组 <a class="header-anchor" href="#_7-数组" aria-label="Permalink to &quot;7 数组&quot;"></a></h2>
+<p>Go 中可以这样定义数组：</p>
+<div class="language-go vp-adaptive-theme"><button title="Copy Code" class="copy"></button><span class="lang">go</span><pre class="shiki shiki-themes github-light github-dark vp-code" tabindex="0" v-pre=""><code><span class="line"><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">var</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8"> a [</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">10</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">]</span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">int</span></span></code></pre>
+</div><p>这会将变量 <code>a</code> 声明为包含 10 个整数的数组。</p>
+<blockquote>
+<p>数组的长度是类型的一部分，声明后不能改变。</p>
+</blockquote>
+<h3 id="_7-1-切片" tabindex="-1">7.1 切片 <a class="header-anchor" href="#_7-1-切片" aria-label="Permalink to &quot;7.1 切片&quot;"></a></h3>
+<p>与 Python 类似，Go 切片的索引范围是<strong>左闭右开</strong>：</p>
+<div class="language-go vp-adaptive-theme"><button title="Copy Code" class="copy"></button><span class="lang">go</span><pre class="shiki shiki-themes github-light github-dark vp-code" tabindex="0" v-pre=""><code><span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">num[</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">1</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">:</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">4</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">] </span><span style="--shiki-light:#6A737D;--shiki-dark:#6A737D">// 取下标 1 到 3 的元素。</span></span></code></pre>
+</div><div class="language-go vp-adaptive-theme"><button title="Copy Code" class="copy"></button><span class="lang">go</span><pre class="shiki shiki-themes github-light github-dark vp-code" tabindex="0" v-pre=""><code><span class="line"><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">func</span><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0"> testSplit</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">() {</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">    str </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">:=</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8"> [</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">4</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">]</span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">string</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">{</span></span>
+<span class="line"><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF">        "aaa"</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF">        "bbb"</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF">        "ccc"</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF">        "ddd"</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">    }</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">    fmt.</span><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">Println</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">(str)</span></span>
+<span class="line"></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">    a </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">:=</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8"> str[</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">0</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">:</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">2</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">]</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">    b </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">:=</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8"> str[</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">1</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">:</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">3</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">]</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">    fmt.</span><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">Println</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">(a, b)</span></span>
+<span class="line"></span>
+<span class="line"><span style="--shiki-light:#6A737D;--shiki-dark:#6A737D">    // 修改切片元素，也会修改底层数组中的对应元素。</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">    b[</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">0</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">] </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">=</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> "XXX"</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">    fmt.</span><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">Println</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">(a, b)</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">    fmt.</span><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">Println</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">(str)</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">}</span></span></code></pre>
+</div><p>切片操作不会复制数组元素，而是创建一个引用底层数组的切片。修改切片元素，会影响底层数组中的对应元素。</p>
+<ul>
+<li>切片描述底层数组中的一段，本身不单独存储这些元素。</li>
+<li>更改切片的元素会修改其底层数组中对应的元素。</li>
+<li>与它共享底层数组的其他切片，也能观察到对应位置的修改。</li>
+</ul>
+<h3 id="_7-2-make" tabindex="-1">7.2 make <a class="header-anchor" href="#_7-2-make" aria-label="Permalink to &quot;7.2 make&quot;"></a></h3>
+<p>可以使用内建函数 <code>make</code> 创建切片。</p>
+<p>先区分两个概念：</p>
+<ul>
+<li><code>len</code>（长度）：切片当前包含的元素个数。</li>
+<li><code>cap</code>（容量）：从切片起始位置到底层数组末尾的元素个数。</li>
+</ul>
+<p>例如，若 <code>str</code> 是长度为 5 的数组，<code>str[0:0]</code> 得到的切片长度为 0，容量仍为 5。</p>
+<p><code>make</code> 会分配一个元素为零值的底层数组，并返回引用它的切片：</p>
+<div class="language-go vp-adaptive-theme"><button title="Copy Code" class="copy"></button><span class="lang">go</span><pre class="shiki shiki-themes github-light github-dark vp-code" tabindex="0" v-pre=""><code><span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">a </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">:=</span><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0"> make</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">([]</span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">int</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">, </span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">5</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">) </span><span style="--shiki-light:#6A737D;--shiki-dark:#6A737D">// len(a)=5, cap(a)=5</span></span></code></pre>
+</div><p>要指定容量，可以传入第三个参数：</p>
+<div class="language-go vp-adaptive-theme"><button title="Copy Code" class="copy"></button><span class="lang">go</span><pre class="shiki shiki-themes github-light github-dark vp-code" tabindex="0" v-pre=""><code><span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">b </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">:=</span><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0"> make</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">([]</span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">int</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">, </span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">0</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">, </span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">5</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">) </span><span style="--shiki-light:#6A737D;--shiki-dark:#6A737D">// len(b)=0, cap(b)=5</span></span>
+<span class="line"></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">b </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">=</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8"> b[:</span><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">cap</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">(b)] </span><span style="--shiki-light:#6A737D;--shiki-dark:#6A737D">// len(b)=5, cap(b)=5</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">b </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">=</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8"> b[</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">1</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">:]     </span><span style="--shiki-light:#6A737D;--shiki-dark:#6A737D">// len(b)=4, cap(b)=4</span></span></code></pre>
+</div><p>因此，创建切片时有两种常见形式：</p>
+<ul>
+<li><code>make([]T, length)</code>：指定元素类型和长度，容量与长度相同。</li>
+<li><code>make([]T, length, capacity)</code>：同时指定长度和容量，容量不能小于长度。</li>
+</ul>
+<p>这里是内建函数 <code>make</code> 支持不同参数形式，并非 Java 式的方法重载。</p>
+<hr>
+<p>原文：<a href="https://blog.csdn.net/m0_46335449/article/details/148147918" target="_blank" rel="noreferrer">go语言基础 — Phil_jida</a>。本文遵循 <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0</a> 许可；本迁移版整理了排版，并修正部分示例和表述。</p>
+]]></content:encoded>
+        </item>
+        <item>
             <title><![CDATA[Tech]]></title>
             <link>https://wang-phil.github.io/blog/tech/</link>
             <guid>https://wang-phil.github.io/blog/tech/</guid>
-            <pubDate>Sun, 28 Jun 2026 09:10:21 GMT</pubDate>
+            <pubDate>Fri, 11 Dec 2026 15:28:30 GMT</pubDate>
             <description><![CDATA[技术文章与工程实践。
  分类
 - 测试开发与自动化
 - Java / Spring 生态
+- Go 语言
 - 工程化与工具链
-欢迎从侧边栏浏览具体文章。]]></description>
+ 文章
+- Go 语言基础：环境变量、变量声明、控制流程、函数、指针、数组]]></description>
             <content:encoded><![CDATA[<h1 id="tech" tabindex="-1">Tech <a class="header-anchor" href="#tech" aria-label="Permalink to &quot;Tech&quot;"></a></h1>
 <p>技术文章与工程实践。</p>
 <h2 id="分类" tabindex="-1">分类 <a class="header-anchor" href="#分类" aria-label="Permalink to &quot;分类&quot;"></a></h2>
 <ul>
 <li>测试开发与自动化</li>
 <li>Java / Spring 生态</li>
+<li>Go 语言</li>
 <li>工程化与工具链</li>
+</ul>
+<h2 id="文章" tabindex="-1">文章 <a class="header-anchor" href="#文章" aria-label="Permalink to &quot;文章&quot;"></a></h2>
+<ul>
+<li><a href="./go-basics.html">Go 语言基础</a>：环境变量、变量声明、控制流程、函数、指针、数组与切片。</li>
 </ul>
 <p>欢迎从侧边栏浏览具体文章。</p>
 ]]></content:encoded>
@@ -120,7 +309,7 @@
             <title><![CDATA[测试开发入门笔记]]></title>
             <link>https://wang-phil.github.io/blog/tech/test-development-notes.html</link>
             <guid>https://wang-phil.github.io/blog/tech/test-development-notes.html</guid>
-            <pubDate>Sun, 28 Jun 2026 09:10:21 GMT</pubDate>
+            <pubDate>Fri, 11 Dec 2026 15:28:30 GMT</pubDate>
             <description><![CDATA[测试开发入门笔记
 测试开发（Test Development / SDET）介于开发与测试之间：既要理解业务与质量目标，也要用代码构建可维护的测试体系。
  常见方向
