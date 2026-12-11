@@ -1,6 +1,15 @@
 {
   "/tech/": [
     {
+      "text": "Go",
+      "items": [
+        {
+          "text": "Go 语言基础",
+          "link": "/tech/go-basics.md"
+        }
+      ]
+    },
+    {
       "text": "测试开发",
       "items": [
         {
