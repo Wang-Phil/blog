@@ -4,7 +4,7 @@
         <title>Phil's Blog</title>
         <link>https://wang-phil.github.io</link>
         <description>undefined</description>
-        <lastBuildDate>Fri, 11 Dec 2026 16:08:06 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 12:28:57 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <copyright>Copyright (c) 2023-present, Phil</copyright>
@@ -12,7 +12,7 @@
             <title><![CDATA[博客开张]]></title>
             <link>https://wang-phil.github.io/blog/blog/hello-world.html</link>
             <guid>https://wang-phil.github.io/blog/blog/hello-world.html</guid>
-            <pubDate>Fri, 11 Dec 2026 16:07:10 GMT</pubDate>
+            <pubDate>Tue, 15 Dec 2026 12:28:21 GMT</pubDate>
             <description><![CDATA[博客开张
 新博客基于 VitePress 搭建，参考了 华铧's Blog 的结构。
  为什么重建
@@ -33,7 +33,7 @@
             <title><![CDATA[Blog]]></title>
             <link>https://wang-phil.github.io/blog/blog/</link>
             <guid>https://wang-phil.github.io/blog/blog/</guid>
-            <pubDate>Fri, 11 Dec 2026 16:07:10 GMT</pubDate>
+            <pubDate>Tue, 15 Dec 2026 12:28:21 GMT</pubDate>
             <description><![CDATA[日常 Blog 与随笔。]]></description>
             <content:encoded><![CDATA[<h1 id="blog" tabindex="-1">Blog <a class="header-anchor" href="#blog" aria-label="Permalink to &quot;Blog&quot;"></a></h1>
 <p>日常 Blog 与随笔。</p>
@@ -43,7 +43,7 @@
             <title><![CDATA[Life]]></title>
             <link>https://wang-phil.github.io/blog/life/</link>
             <guid>https://wang-phil.github.io/blog/life/</guid>
-            <pubDate>Fri, 11 Dec 2026 16:07:10 GMT</pubDate>
+            <pubDate>Tue, 15 Dec 2026 12:28:21 GMT</pubDate>
             <description><![CDATA[生活记录与随笔。]]></description>
             <content:encoded><![CDATA[<h1 id="life" tabindex="-1">Life <a class="header-anchor" href="#life" aria-label="Permalink to &quot;Life&quot;"></a></h1>
 <p>生活记录与随笔。</p>
@@ -53,7 +53,7 @@
             <title><![CDATA[About Me]]></title>
             <link>https://wang-phil.github.io/blog/me/</link>
             <guid>https://wang-phil.github.io/blog/me/</guid>
-            <pubDate>Fri, 11 Dec 2026 16:07:10 GMT</pubDate>
+            <pubDate>Tue, 15 Dec 2026 12:28:21 GMT</pubDate>
             <description><![CDATA[Self introduction
 - 腾讯测试开发工程师，关注自动化测试、质量工程与测试基础设施。
 - 吉林大学计算机科学与技术学院硕士，东莞理工学院软件工程本科。
@@ -85,10 +85,34 @@
 ]]></content:encoded>
         </item>
         <item>
+            <title><![CDATA[随想]]></title>
+            <link>https://wang-phil.github.io/blog/moments/</link>
+            <guid>https://wang-phil.github.io/blog/moments/</guid>
+            <pubDate>Tue, 15 Dec 2026 12:28:21 GMT</pubDate>
+            <description><![CDATA[&lt;script setup
+import { ref, computed, onMounted } from 'vue'
+import { withBase } from 'vitepress']]></description>
+            <content:encoded><![CDATA[<h1 id="随想" tabindex="-1">随想 <a class="header-anchor" href="#随想" aria-label="Permalink to &quot;随想&quot;"></a></h1>
+<section class="journal">
+  <input v-model="term" type="search" placeholder="搜索随想或标签" aria-label="搜索随想或标签">
+  <p v-if="!visible.length">{{ state }}</p>
+  <article v-for="p in visible" :key="p.id">
+    <time>{{ date(p.id) }}</time>
+    <h3 v-if="p.title">{{ p.title }}</h3>
+    <p>{{ p.text }}</p>
+    <div class="photos">
+      <a v-for="img in p.photos" :key="img" :href="base+img" target="_blank" rel="noopener"><img :src="base+img" loading="lazy" alt="查看随想配图"></a>
+    </div>
+    <button v-for="t in p.tags" :key="t" @click="term=term===t?'':t">#{{ t }}</button>
+  </article>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
             <title><![CDATA[Read]]></title>
             <link>https://wang-phil.github.io/blog/read/</link>
             <guid>https://wang-phil.github.io/blog/read/</guid>
-            <pubDate>Fri, 11 Dec 2026 16:07:10 GMT</pubDate>
+            <pubDate>Tue, 15 Dec 2026 12:28:21 GMT</pubDate>
             <description><![CDATA[读书笔记与阅读摘录。]]></description>
             <content:encoded><![CDATA[<h1 id="read" tabindex="-1">Read <a class="header-anchor" href="#read" aria-label="Permalink to &quot;Read&quot;"></a></h1>
 <p>读书笔记与阅读摘录。</p>
@@ -98,7 +122,7 @@
             <title><![CDATA[Go 语言基础]]></title>
             <link>https://wang-phil.github.io/blog/tech/go-basics.html</link>
             <guid>https://wang-phil.github.io/blog/tech/go-basics.html</guid>
-            <pubDate>Fri, 11 Dec 2026 16:07:10 GMT</pubDate>
+            <pubDate>Tue, 15 Dec 2026 12:28:21 GMT</pubDate>
             <description><![CDATA[Go 环境变量、变量声明、判断与循环、函数、指针、数组和切片的学习笔记。]]></description>
             <content:encoded><![CDATA[<h1 id="go-语言基础" tabindex="-1">Go 语言基础 <a class="header-anchor" href="#go-语言基础" aria-label="Permalink to &quot;Go 语言基础&quot;"></a></h1>
 <blockquote>
@@ -280,7 +304,7 @@
             <title><![CDATA[Tech]]></title>
             <link>https://wang-phil.github.io/blog/tech/</link>
             <guid>https://wang-phil.github.io/blog/tech/</guid>
-            <pubDate>Fri, 11 Dec 2026 16:07:10 GMT</pubDate>
+            <pubDate>Tue, 15 Dec 2026 12:28:21 GMT</pubDate>
             <description><![CDATA[技术文章与工程实践。
  分类
 - 测试开发与自动化
@@ -313,7 +337,7 @@
             <title><![CDATA[测试开发入门笔记]]></title>
             <link>https://wang-phil.github.io/blog/tech/test-development-notes.html</link>
             <guid>https://wang-phil.github.io/blog/tech/test-development-notes.html</guid>
-            <pubDate>Fri, 11 Dec 2026 16:07:10 GMT</pubDate>
+            <pubDate>Tue, 15 Dec 2026 12:28:21 GMT</pubDate>
             <description><![CDATA[测试开发入门笔记
 测试开发（Test Development / SDET）介于开发与测试之间：既要理解业务与质量目标，也要用代码构建可维护的测试体系。
  常见方向
@@ -335,7 +359,7 @@
             <title><![CDATA[CSDN 博客归档]]></title>
             <link>https://wang-phil.github.io/blog/tech/csdn/</link>
             <guid>https://wang-phil.github.io/blog/tech/csdn/</guid>
-            <pubDate>Fri, 11 Dec 2026 16:07:10 GMT</pubDate>
+            <pubDate>Tue, 15 Dec 2026 12:28:21 GMT</pubDate>
             <description><![CDATA[
 # CSDN 博客归档
 
