@@ -4,3 +4,8 @@ node_modules/
 .DS_Store
 .migration/
 __pycache__/
+
+# Independent private site, never publish with GitHub Pages
+/blog-private/
+
+/docs/public/moments-data/

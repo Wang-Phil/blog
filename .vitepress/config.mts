@@ -11,6 +11,9 @@ const RSS: RSSOptions = {
   copyright: "Copyright (c) 2023-present, Phil",
 };
 
+import { buildMoments } from './moments.mjs'
+buildMoments(import.meta.dirname + '/..')
+
 export default defineConfig({
   title: "Phil's Blog",
   description: "Inspire Creativity, Enrich Life.",
@@ -27,6 +30,7 @@ export default defineConfig({
       provider: "local",
     },
     nav: [
+      { text: '随想', link: '/moments/' },
       { text: "Home", link: "/" },
       { text: "🧑🏻‍💻 Tech", link: "/tech/" },
       { text: "✍🏼 Blog", link: "/blog/" },
